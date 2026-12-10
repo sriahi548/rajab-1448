@@ -1,0 +1,3615 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+  <meta name="theme-color" content="#0f4c45">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="مراقبه رجب ۱۴۴۸">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="apple-touch-icon" href="./icon-192.png">
+  <title>مراقبه‌ی رجب‌المرجب ۱۴۴۸ | پلنر تعاملی و ادعیه</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230f4c45'/%3E%3Cpath d='M38 14a18 18 0 1 0 12 31.5A15 15 0 1 1 38 14z' fill='%23e5c16c'/%3E%3Ccircle cx='44' cy='21' r='2.5' fill='%23e5c16c'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Estedad:wght@300;400;500;600;700;800&family=Mirza:wght@400;500;600;700&family=Vazirmatn:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/@fontsource-variable/parastoo@5.3.0/index.min.css" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #f6f3ec;
+      --bg-elevated: #ffffff;
+      --bg-subtle: #ede7da;
+      --bg-card-hover: #fcfaf5;
+      --primary: #0f4c45;
+      --primary-light: #17695f;
+      --primary-soft: rgba(15, 76, 69, 0.1);
+      --gold: #b8892e;
+      --gold-light: #d9b462;
+      --gold-soft: rgba(184, 137, 46, 0.14);
+      --text: #1c2624;
+      --text-muted: #5b6966;
+      --border: #dfd7c6;
+      --success: #1b7a58;
+      --success-soft: rgba(27, 122, 88, 0.12);
+      --danger: #b83b3b;
+      --danger-soft: rgba(184, 59, 59, 0.12);
+      --shadow-sm: 0 2px 8px rgba(15, 40, 35, 0.05);
+      --shadow-md: 0 8px 24px rgba(15, 40, 35, 0.09);
+      --shadow-lg: 0 18px 46px rgba(15, 40, 35, 0.18);
+      --radius-sm: 10px;
+      --radius-md: 16px;
+      --radius-lg: 22px;
+      --ui-font: 'Vazirmatn', system-ui, -apple-system, sans-serif;
+      --ui-lh: 1.7;
+      --ui-para-lh: 1.9;
+      --arabic-size: 22px;
+      --arabic-lh: 2.35;
+    }
+
+    html {
+      font-size: var(--ui-root-size, 16px);
+    }
+
+    html[data-ui-font="parastoo"] {
+      --ui-lh: 1.44;
+      --ui-para-lh: 1.54;
+    }
+
+    html[data-ui-font="mirza"] {
+      --ui-lh: 1.46;
+      --ui-para-lh: 1.56;
+    }
+
+    html.dark {
+      --bg: #0c1413;
+      --bg-elevated: #14211f;
+      --bg-subtle: #1b2c29;
+      --bg-card-hover: #192926;
+      --primary: #2aa392;
+      --primary-light: #3bc0ad;
+      --primary-soft: rgba(42, 163, 146, 0.16);
+      --gold: #e0b860;
+      --gold-light: #f0cf82;
+      --gold-soft: rgba(224, 184, 96, 0.15);
+      --text: #edf2f0;
+      --text-muted: #98aba6;
+      --border: #253b37;
+      --success: #34c78d;
+      --success-soft: rgba(52, 199, 141, 0.16);
+      --danger: #e26464;
+      --danger-soft: rgba(226, 100, 100, 0.16);
+      --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.25);
+      --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.35);
+      --shadow-lg: 0 18px 46px rgba(0, 0, 0, 0.55);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    body {
+      font-family: var(--ui-font);
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: var(--ui-lh);
+      min-height: 100vh;
+      overflow-x: hidden;
+      transition: background-color 0.25s ease, color 0.25s ease;
+    }
+
+    button, input, textarea, select {
+      font-family: inherit;
+      color: inherit;
+    }
+
+    button {
+      cursor: pointer;
+      border: none;
+      background: none;
+    }
+
+    .arabic-text {
+      font-family: 'Amiri', 'Traditional Arabic', 'Geeza Pro', serif;
+      font-size: var(--arabic-size);
+      line-height: var(--arabic-lh);
+      direction: rtl;
+      text-align: justify;
+      color: var(--text);
+      word-spacing: 2px;
+    }
+
+    /* ==================== TOP HEADER ==================== */
+    .app-header {
+      background: linear-gradient(135deg, #0a3832 0%, #11524a 55%, #0c403a 100%);
+      color: #f8f4ea;
+      position: relative;
+      overflow: hidden;
+      border-bottom: 3px solid var(--gold);
+    }
+
+    .app-header::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      opacity: 0.08;
+      background-image: radial-gradient(circle at 20% 25%, #f0cf82 1.5px, transparent 1.5px),
+                        radial-gradient(circle at 80% 70%, #f0cf82 1.5px, transparent 1.5px);
+      background-size: 36px 36px;
+      pointer-events: none;
+    }
+
+    .header-inner {
+      max-width: 1040px;
+      margin: 0 auto;
+      padding: 16px 16px 18px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .header-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .brand-icon {
+      width: 42px;
+      height: 42px;
+      border-radius: 13px;
+      background: rgba(240, 207, 130, 0.14);
+      border: 1px solid rgba(240, 207, 130, 0.35);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .brand h1 {
+      font-size: 1.15rem;
+      font-weight: 800;
+      line-height: 1.3;
+    }
+
+    .brand-sub {
+      font-size: 0.78rem;
+      color: #d0e2de;
+    }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+
+    .icon-btn {
+      height: 36px;
+      padding: 0 11px;
+      border-radius: 11px;
+      background: rgba(255, 255, 255, 0.1);
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      color: #f8f4ea;
+      font-size: 0.8rem;
+      font-weight: 600;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      transition: background 0.2s, transform 0.15s;
+    }
+
+    .icon-btn:hover { background: rgba(255, 255, 255, 0.18); }
+    .icon-btn:active { transform: scale(0.96); }
+
+    /* Sleek Personalized Monthly Progress Card */
+    .pro-progress-card {
+      margin-top: 14px;
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(240, 207, 130, 0.26);
+      border-radius: 16px;
+      padding: 13px 16px;
+      backdrop-filter: blur(6px);
+    }
+
+    .pro-progress-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 10px;
+      flex-wrap: wrap;
+    }
+
+    .pro-progress-title {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.86rem;
+      font-weight: 700;
+      color: #f8f4ea;
+    }
+
+    .pro-progress-meta {
+      font-size: 0.76rem;
+      color: #d6e4e0;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .pro-pct-badge {
+      background: linear-gradient(135deg, #d9b462, #f1d48a);
+      color: #0b332e;
+      font-weight: 800;
+      font-size: 0.88rem;
+      padding: 2px 10px;
+      border-radius: 99px;
+      box-shadow: 0 2px 10px rgba(217, 180, 98, 0.35);
+    }
+
+    .pro-bar-track {
+      position: relative;
+      height: 11px;
+      border-radius: 99px;
+      background: rgba(0, 0, 0, 0.28);
+      overflow: hidden;
+      border: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    .pro-bar-fill {
+      height: 100%;
+      width: 0%;
+      border-radius: 99px;
+      background: linear-gradient(90deg, #c99738 0%, #e5be6a 55%, #faecc0 100%);
+      box-shadow: 0 0 12px rgba(240, 207, 130, 0.55);
+      transition: width 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .pro-progress-bottom {
+      margin-top: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      font-size: 0.74rem;
+      color: #cbe0db;
+      flex-wrap: wrap;
+    }
+
+    /* ==================== STICKY NAVIGATION ==================== */
+    .main-nav-wrap {
+      position: sticky;
+      top: 0;
+      z-index: 30;
+      background: var(--bg);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .main-nav {
+      max-width: 1040px;
+      margin: 0 auto;
+      padding: 10px 14px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .nav-tabs {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 6px;
+      background: var(--bg-subtle);
+      padding: 4px;
+      border-radius: 14px;
+      width: 100%;
+      max-width: 540px;
+    }
+
+    .nav-tab {
+      padding: 8px 6px;
+      border-radius: 10px;
+      font-size: 0.84rem;
+      font-weight: 700;
+      color: var(--text-muted);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 5px;
+      transition: all 0.2s;
+      white-space: nowrap;
+      overflow: hidden;
+    }
+
+    .nav-tab.active {
+      background: var(--bg-elevated);
+      color: var(--primary);
+      box-shadow: var(--shadow-sm);
+    }
+
+    /* ==================== MAIN CONTAINER ==================== */
+    .container {
+      max-width: 1040px;
+      margin: 0 auto;
+      padding: 16px 16px 84px;
+    }
+
+    .view-panel { display: none; }
+    .view-panel.active {
+      display: block;
+      animation: fadeIn 0.22s ease;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(6px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* ==================== DAY STRIP ==================== */
+    .day-strip-card {
+      background: var(--bg-elevated);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 12px 14px;
+      box-shadow: var(--shadow-sm);
+      margin-bottom: 14px;
+    }
+
+    .day-strip-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 10px;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .day-nav-controls {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .day-arrow {
+      width: 34px;
+      height: 34px;
+      border-radius: 10px;
+      background: var(--bg-subtle);
+      color: var(--text);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1rem;
+      transition: background 0.15s;
+    }
+
+    .day-arrow:hover {
+      background: var(--primary-soft);
+      color: var(--primary);
+    }
+
+    .day-arrow:disabled { opacity: 0.4; cursor: not-allowed; }
+
+    .current-day-title {
+      font-size: 1.02rem;
+      font-weight: 800;
+      color: var(--text);
+    }
+
+    .current-day-shamsi {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+    }
+
+    .day-pills {
+      display: flex;
+      gap: 7px;
+      overflow-x: auto;
+      padding: 4px 2px 8px;
+      scrollbar-width: thin;
+      scrollbar-color: var(--border) transparent;
+    }
+
+    .day-pill {
+      min-width: 56px;
+      padding: 7px 5px;
+      border-radius: 13px;
+      background: var(--bg);
+      border: 1.5px solid var(--border);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 2px;
+      position: relative;
+      flex-shrink: 0;
+      transition: all 0.18s;
+    }
+
+    .day-pill:hover { border-color: var(--primary); }
+
+    .day-pill.selected {
+      background: var(--primary);
+      border-color: var(--primary);
+      color: #fff;
+      box-shadow: 0 4px 14px rgba(15, 76, 69, 0.28);
+    }
+
+    .day-pill.selected .dp-weekday,
+    .day-pill.selected .dp-shamsi { color: rgba(255, 255, 255, 0.85); }
+
+    .day-pill.friday:not(.selected) {
+      border-color: var(--gold-light);
+      background: var(--gold-soft);
+    }
+
+    .day-pill.planned-fast:not(.selected) {
+      box-shadow: inset 0 -3px 0 var(--primary);
+    }
+
+    .dp-weekday { font-size: 0.64rem; color: var(--text-muted); }
+    .dp-num { font-size: 1.02rem; font-weight: 800; line-height: 1.2; }
+    .dp-shamsi { font-size: 0.64rem; color: var(--text-muted); }
+
+    .dp-dots {
+      display: flex;
+      align-items: center;
+      gap: 3px;
+      height: 9px;
+      margin-top: 2px;
+    }
+
+    .dp-dot { width: 6px; height: 6px; border-radius: 50%; }
+    .dp-dot.done { background: var(--success); }
+    .dp-dot.partial { background: var(--gold); }
+    .dp-dot.occasion { background: #c9587a; }
+    .day-pill.selected .dp-dot.done { background: #8cf2c5; }
+    .day-pill.selected .dp-dot.partial { background: #ffe08a; }
+
+    .dp-star {
+      position: absolute;
+      top: 3px;
+      left: 5px;
+      font-size: 0.6rem;
+      color: var(--gold);
+    }
+
+    .day-pill.selected .dp-star { color: #ffe08a; }
+
+    /* ==================== DAILY HADITH CARD ==================== */
+    .daily-hadith-card {
+      background: linear-gradient(135deg, var(--bg-elevated) 0%, var(--bg-subtle) 100%);
+      border: 1.5px solid rgba(184, 137, 46, 0.4);
+      border-right: 5px solid var(--gold);
+      border-radius: var(--radius-md);
+      padding: 13px 15px;
+      margin-bottom: 16px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .daily-hadith-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 6px;
+      flex-wrap: wrap;
+    }
+
+    .daily-hadith-label {
+      font-size: 0.78rem;
+      font-weight: 800;
+      color: var(--gold);
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .daily-hadith-nav { display: flex; align-items: center; gap: 5px; }
+
+    .hadith-mini-btn {
+      width: 26px;
+      height: 26px;
+      border-radius: 8px;
+      background: var(--bg-elevated);
+      border: 1px solid var(--border);
+      color: var(--text);
+      font-size: 0.8rem;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .hadith-mini-btn:hover { border-color: var(--primary); color: var(--primary); }
+
+    .daily-hadith-arabic {
+      font-family: 'Amiri', 'Traditional Arabic', serif;
+      font-size: 1.22rem;
+      line-height: 2.1;
+      color: var(--primary);
+      font-weight: 700;
+      margin-bottom: 4px;
+    }
+
+    .daily-hadith-fa {
+      font-size: 0.86rem;
+      line-height: var(--ui-para-lh);
+      color: var(--text);
+    }
+
+    .daily-hadith-footer {
+      margin-top: 9px;
+      padding-top: 8px;
+      border-top: 1px dashed var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .hadith-seg-item {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-right: 4px solid var(--gold);
+      border-radius: 12px;
+      padding: 12px 14px;
+      margin-bottom: 10px;
+    }
+
+    .hadith-seg-item.active-seg {
+      border-color: var(--primary);
+      border-right-color: var(--primary);
+      background: var(--primary-soft);
+    }
+
+    /* ==================== BANNERS & BADGES ==================== */
+    .occasion-banner {
+      background: linear-gradient(135deg, var(--gold-soft), rgba(15, 76, 69, 0.06));
+      border: 1px solid rgba(184, 137, 46, 0.35);
+      border-radius: var(--radius-sm);
+      padding: 9px 13px;
+      margin-top: 8px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.84rem;
+      font-weight: 600;
+    }
+
+    .badge-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      padding: 3px 9px;
+      border-radius: 99px;
+      font-size: 0.72rem;
+      font-weight: 700;
+      white-space: nowrap;
+    }
+
+    .badge-gold { background: var(--gold-soft); color: var(--gold); border: 1px solid rgba(184, 137, 46, 0.3); }
+    .badge-primary { background: var(--primary-soft); color: var(--primary); }
+    .badge-success { background: var(--success-soft); color: var(--success); }
+
+    /* ==================== DAILY ACTIONS ZONES ==================== */
+    .zone-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 10px;
+      flex-wrap: wrap;
+    }
+
+    .zone-title {
+      font-size: 0.96rem;
+      font-weight: 800;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .filter-pills { display: flex; gap: 6px; flex-wrap: wrap; }
+
+    .filter-pill {
+      padding: 5px 11px;
+      border-radius: 99px;
+      font-size: 0.76rem;
+      font-weight: 600;
+      background: var(--bg-elevated);
+      border: 1px solid var(--border);
+      color: var(--text-muted);
+      transition: all 0.15s;
+    }
+
+    .filter-pill.active {
+      background: var(--primary);
+      border-color: var(--primary);
+      color: #fff;
+    }
+
+    .actions-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
+    }
+
+    .action-card {
+      background: var(--bg-elevated);
+      border: 1.5px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 14px;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      transition: border-color 0.2s, background-color 0.2s;
+    }
+
+    .action-card.core-highlight {
+      border-right: 4px solid var(--primary);
+    }
+
+    .action-card:hover {
+      border-color: var(--primary-light);
+      background: var(--bg-card-hover);
+    }
+
+    .action-card.completed {
+      border-color: var(--success);
+      border-right-color: var(--success);
+      background: linear-gradient(180deg, var(--success-soft) 0%, var(--bg-elevated) 100%);
+    }
+
+    .action-card-top {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .action-info {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      flex: 1;
+      min-width: 0;
+    }
+
+    .action-num {
+      width: 28px;
+      height: 28px;
+      border-radius: 9px;
+      background: var(--bg-subtle);
+      color: var(--primary);
+      font-size: 0.78rem;
+      font-weight: 800;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+
+    .action-card.completed .action-num {
+      background: var(--success);
+      color: #fff;
+    }
+
+    .action-title-wrap { min-width: 0; flex: 1; }
+
+    .action-title {
+      font-size: 0.94rem;
+      font-weight: 700;
+      color: var(--text);
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+
+    .action-subtitle {
+      font-size: 0.78rem;
+      color: var(--text-muted);
+      margin-top: 2px;
+      line-height: 1.5;
+    }
+
+    .check-btn {
+      width: 34px;
+      height: 34px;
+      border-radius: 11px;
+      border: 2px solid var(--border);
+      background: var(--bg);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      transition: all 0.18s;
+      color: transparent;
+    }
+
+    .check-btn:hover { border-color: var(--success); }
+    .check-btn.checked {
+      background: var(--success);
+      border-color: var(--success);
+      color: #fff;
+      box-shadow: 0 3px 10px rgba(27, 122, 88, 0.3);
+    }
+
+    .dual-checks { display: flex; gap: 8px; flex-wrap: wrap; }
+
+    .mini-check-btn {
+      flex: 1;
+      min-width: 105px;
+      padding: 7px 10px;
+      border-radius: 10px;
+      border: 1.5px solid var(--border);
+      background: var(--bg);
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: var(--text);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      transition: all 0.18s;
+    }
+
+    .mini-check-btn:hover { border-color: var(--primary); }
+    .mini-check-btn.checked {
+      background: var(--success);
+      border-color: var(--success);
+      color: #fff;
+    }
+
+    .action-footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      padding-top: 8px;
+      border-top: 1px dashed var(--border);
+      flex-wrap: wrap;
+    }
+
+    .card-btn {
+      padding: 5px 10px;
+      border-radius: 9px;
+      font-size: 0.76rem;
+      font-weight: 600;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      transition: all 0.15s;
+    }
+
+    .card-btn-outline {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      color: var(--text);
+    }
+
+    .card-btn-outline:hover { border-color: var(--primary); color: var(--primary); }
+
+    .card-btn-tasbih {
+      background: var(--primary-soft);
+      color: var(--primary);
+    }
+
+    .card-btn-tasbih:hover { background: var(--primary); color: #fff; }
+
+    .count-tag {
+      font-size: 0.73rem;
+      font-weight: 700;
+      color: var(--gold);
+      background: var(--gold-soft);
+      padding: 2px 8px;
+      border-radius: 8px;
+    }
+
+    /* Collapsible Sections */
+    .section-card {
+      background: var(--bg-elevated);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 15px;
+      margin-top: 16px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .section-card-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      cursor: pointer;
+    }
+
+    .section-card-title {
+      font-size: 0.94rem;
+      font-weight: 800;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .morning-evening-list {
+      margin-top: 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+    }
+
+    .me-row {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 10px 12px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .me-text { flex: 1; min-width: 190px; font-size: 0.85rem; }
+    .me-checks { display: flex; align-items: center; gap: 6px; }
+
+    .note-textarea {
+      width: 100%;
+      min-height: 80px;
+      margin-top: 10px;
+      padding: 12px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      background: var(--bg);
+      font-size: 0.86rem;
+      resize: vertical;
+      outline: none;
+    }
+
+    .note-textarea:focus { border-color: var(--primary); }
+
+    /* ==================== FULL MONTH TABLE ==================== */
+    .table-toolbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 12px;
+      flex-wrap: wrap;
+    }
+
+    .table-wrapper {
+      background: var(--bg-elevated);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      box-shadow: var(--shadow-sm);
+      overflow-x: auto;
+      max-height: 74vh;
+      overflow-y: auto;
+    }
+
+    table.month-table {
+      width: 100%;
+      border-collapse: separate;
+      border-spacing: 0;
+      min-width: 960px;
+      font-size: 0.77rem;
+    }
+
+    .month-table th, .month-table td {
+      border-bottom: 1px solid var(--border);
+      border-left: 1px solid var(--border);
+      text-align: center;
+      padding: 7px 5px;
+    }
+
+    .month-table thead th {
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      background: var(--primary);
+      color: #fff;
+      font-weight: 700;
+      padding: 9px 4px;
+      vertical-align: bottom;
+    }
+
+    .month-table thead th.core-col {
+      background: #0b3a34;
+      box-shadow: inset 0 -3px 0 var(--gold-light);
+    }
+
+    .month-table thead th.sticky-col {
+      right: 0;
+      z-index: 20;
+      min-width: 130px;
+    }
+
+    .month-table tbody td.sticky-col {
+      position: sticky;
+      right: 0;
+      z-index: 5;
+      background: var(--bg-elevated);
+      text-align: right;
+      padding: 7px 10px;
+      font-weight: 700;
+      border-left: 2px solid var(--border);
+    }
+
+    .month-table tbody tr.friday-row td.sticky-col { background: var(--gold-soft); }
+    .month-table tbody tr.friday-row { background: rgba(184, 137, 46, 0.05); }
+
+    .month-table tbody tr.occasion-row td {
+      background: var(--bg-subtle);
+      color: var(--primary);
+      font-size: 0.75rem;
+      font-weight: 700;
+      text-align: right;
+      padding: 5px 12px;
+    }
+
+    .th-num {
+      display: inline-flex;
+      width: 20px;
+      height: 20px;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.2);
+      align-items: center;
+      justify-content: center;
+      font-size: 0.7rem;
+      margin-bottom: 3px;
+    }
+
+    .th-name { display: block; font-size: 0.71rem; line-height: 1.3; }
+
+    .grid-cell-btn {
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      border: 1.5px solid var(--border);
+      background: var(--bg);
+      color: var(--text-muted);
+      font-size: 0.67rem;
+      font-weight: 700;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      line-height: 1.05;
+      position: relative;
+      transition: all 0.15s;
+    }
+
+    .grid-cell-btn:hover { border-color: var(--primary); transform: scale(1.06); }
+    .grid-cell-btn.done { background: var(--success); border-color: var(--success); color: #fff; }
+    .grid-cell-btn.partial { background: var(--gold-soft); border-color: var(--gold); color: var(--gold); }
+    .grid-cell-btn.planned-ring { border-color: var(--primary); border-style: dashed; }
+
+    .cell-star { position: absolute; top: -4px; left: -3px; font-size: 0.68rem; color: var(--gold); }
+
+    /* ==================== LIBRARY VIEW ==================== */
+    .hadith-hero {
+      background: linear-gradient(135deg, var(--bg-elevated) 0%, var(--bg-subtle) 100%);
+      border: 1.5px solid rgba(184, 137, 46, 0.4);
+      border-radius: var(--radius-lg);
+      padding: 18px;
+      margin-bottom: 16px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .hadith-hero h2 {
+      font-size: 1rem;
+      font-weight: 800;
+      color: var(--primary);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .hadith-source {
+      margin-top: 10px;
+      font-size: 0.77rem;
+      color: var(--gold);
+      font-weight: 700;
+    }
+
+    .library-controls {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 12px;
+      flex-wrap: wrap;
+    }
+
+    .search-input {
+      flex: 1;
+      min-width: 200px;
+      padding: 10px 14px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      background: var(--bg-elevated);
+      font-size: 0.86rem;
+      outline: none;
+    }
+
+    .search-input:focus { border-color: var(--primary); }
+
+    .font-controls {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      background: var(--bg-elevated);
+      border: 1px solid var(--border);
+      padding: 4px 8px;
+      border-radius: 12px;
+      font-size: 0.78rem;
+    }
+
+    .font-btn {
+      width: 30px;
+      height: 30px;
+      border-radius: 8px;
+      background: var(--bg-subtle);
+      font-weight: 800;
+      color: var(--text);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .font-btn:hover { background: var(--primary); color: #fff; }
+
+    .jump-chips {
+      display: flex;
+      gap: 6px;
+      overflow-x: auto;
+      padding-bottom: 10px;
+      margin-bottom: 8px;
+    }
+
+    .jump-chip {
+      padding: 6px 12px;
+      border-radius: 99px;
+      background: var(--bg-elevated);
+      border: 1px solid var(--border);
+      font-size: 0.76rem;
+      font-weight: 600;
+      white-space: nowrap;
+      color: var(--text);
+    }
+
+    .jump-chip:hover { border-color: var(--primary); color: var(--primary); }
+
+    .dua-lib-card {
+      background: var(--bg-elevated);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 16px;
+      margin-bottom: 13px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .dua-lib-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 10px;
+      padding-bottom: 10px;
+      border-bottom: 1px solid var(--border);
+      flex-wrap: wrap;
+    }
+
+    .dua-lib-title {
+      font-size: 0.98rem;
+      font-weight: 800;
+      color: var(--primary);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .dua-box {
+      background: var(--bg);
+      border-right: 4px solid var(--gold);
+      border-radius: 12px;
+      padding: 15px 16px;
+      margin-top: 10px;
+    }
+
+    /* ==================== MODALS & ONBOARDING WIZARD ==================== */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(8, 22, 20, 0.74);
+      backdrop-filter: blur(5px);
+      z-index: 100;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 14px;
+    }
+
+    .modal-backdrop.open {
+      display: flex;
+      animation: fadeIn 0.2s ease;
+    }
+
+    .modal-dialog {
+      background: var(--bg-elevated);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      width: 100%;
+      max-width: 680px;
+      max-height: 90vh;
+      display: flex;
+      flex-direction: column;
+      box-shadow: var(--shadow-lg);
+      overflow: hidden;
+    }
+
+    .modal-dialog.small { max-width: 430px; }
+
+    .modal-header {
+      padding: 15px 18px;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .modal-title { font-size: 1rem; font-weight: 800; color: var(--primary); }
+
+    .modal-close {
+      width: 34px;
+      height: 34px;
+      border-radius: 10px;
+      background: var(--bg-subtle);
+      color: var(--text);
+      font-size: 1.2rem;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .modal-body { padding: 18px; overflow-y: auto; flex: 1; }
+
+    .modal-footer {
+      padding: 12px 18px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .btn-primary {
+      background: var(--primary);
+      color: #fff;
+      padding: 9px 16px;
+      border-radius: 11px;
+      font-size: 0.85rem;
+      font-weight: 700;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: opacity 0.15s, transform 0.12s;
+    }
+
+    .btn-primary:hover { opacity: 0.92; }
+    .btn-primary:active { transform: scale(0.97); }
+
+    .btn-secondary {
+      background: var(--bg-subtle);
+      color: var(--text);
+      padding: 9px 14px;
+      border-radius: 11px;
+      font-size: 0.83rem;
+      font-weight: 600;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .btn-danger {
+      background: var(--danger-soft);
+      color: var(--danger);
+      padding: 9px 14px;
+      border-radius: 11px;
+      font-size: 0.83rem;
+      font-weight: 700;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    /* Onboarding Specific Styles */
+    .ob-steps-bar {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 11px 18px 11px;
+      flex-shrink: 0;
+      border-bottom: 1px solid var(--border);
+      background: var(--bg-elevated);
+    }
+
+    .ob-step-dot {
+      height: 6px;
+      flex: 1;
+      border-radius: 99px;
+      background: var(--bg-subtle);
+      transition: background 0.25s;
+    }
+
+    .ob-step-dot.active { background: var(--primary); }
+    .ob-step-dot.done { background: var(--gold); }
+
+    .ob-step-panel { display: none; }
+    .ob-step-panel.active { display: block; animation: fadeIn 0.2s ease; }
+
+    .ob-guide-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+      margin: 12px 0;
+    }
+
+    .ob-guide-box {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 10px;
+      text-align: center;
+    }
+
+    .ob-guide-box strong {
+      display: block;
+      font-size: 0.82rem;
+      color: var(--primary);
+      margin: 4px 0 2px;
+    }
+
+    .ob-guide-box span {
+      font-size: 0.72rem;
+      color: var(--text-muted);
+      line-height: 1.5;
+      display: block;
+    }
+
+    .font-picker-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 8px;
+      margin-top: 8px;
+    }
+
+    .font-option-card {
+      border: 1.5px solid var(--border);
+      background: var(--bg);
+      border-radius: 12px;
+      padding: 10px 12px;
+      text-align: right;
+      transition: all 0.15s;
+    }
+
+    .font-option-card:hover { border-color: var(--primary); }
+
+    .font-option-card.selected {
+      border-color: var(--primary);
+      background: var(--primary-soft);
+      box-shadow: 0 0 0 1px var(--primary);
+    }
+
+    .ob-commit-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 8px;
+      margin-top: 10px;
+    }
+
+    .ob-commit-item {
+      border: 1.5px solid var(--border);
+      background: var(--bg);
+      border-radius: 12px;
+      padding: 9px 11px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      text-align: right;
+      transition: all 0.15s;
+    }
+
+    .ob-commit-item.selected {
+      border-color: var(--primary);
+      background: var(--primary-soft);
+    }
+
+    .ob-check-box {
+      width: 22px;
+      height: 22px;
+      border-radius: 7px;
+      border: 1.5px solid var(--border);
+      background: var(--bg-elevated);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.75rem;
+      color: transparent;
+      flex-shrink: 0;
+    }
+
+    .ob-commit-item.selected .ob-check-box {
+      background: var(--primary);
+      border-color: var(--primary);
+      color: #fff;
+    }
+
+    .fasting-hadith-box {
+      background: linear-gradient(135deg, var(--gold-soft), var(--bg));
+      border: 1px solid rgba(184, 137, 46, 0.38);
+      border-right: 4px solid var(--gold);
+      border-radius: 14px;
+      padding: 12px 14px;
+      font-size: 0.84rem;
+      line-height: var(--ui-para-lh);
+      text-align: justify;
+      margin-bottom: 12px;
+    }
+
+    .fasting-milestones {
+      display: flex;
+      gap: 6px;
+      flex-wrap: wrap;
+      margin-bottom: 12px;
+    }
+
+    .fm-pill {
+      font-size: 0.72rem;
+      font-weight: 700;
+      padding: 4px 9px;
+      border-radius: 99px;
+      background: var(--bg-subtle);
+      color: var(--text-muted);
+      border: 1px solid var(--border);
+    }
+
+    .fm-pill.reached {
+      background: var(--success-soft);
+      color: var(--success);
+      border-color: var(--success);
+    }
+
+    .mini-cal-weekdays {
+      display: grid;
+      grid-template-columns: repeat(7, minmax(0, 1fr));
+      gap: 5px;
+      margin-top: 10px;
+      margin-bottom: 5px;
+      text-align: center;
+    }
+
+    .mini-cal-wd {
+      font-size: 0.7rem;
+      font-weight: 800;
+      color: var(--primary);
+      padding: 4px 0;
+      border-radius: 8px;
+      background: var(--bg-subtle);
+    }
+
+    .mini-cal-wd.fri {
+      color: var(--gold);
+      background: var(--gold-soft);
+    }
+
+    .mini-cal-grid {
+      display: grid;
+      grid-template-columns: repeat(7, minmax(0, 1fr));
+      gap: 5px;
+    }
+
+    .mini-cal-empty {
+      visibility: hidden;
+      pointer-events: none;
+    }
+
+    .mini-cal-day {
+      padding: 7px 2px;
+      border-radius: 10px;
+      border: 1.5px solid var(--border);
+      background: var(--bg);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.74rem;
+      position: relative;
+      transition: all 0.15s;
+      min-height: 44px;
+    }
+
+    .mini-cal-day.fri:not(.selected) {
+      border-color: var(--gold-light);
+      background: var(--gold-soft);
+    }
+
+    .mini-cal-day:hover { border-color: var(--primary); }
+
+    .mini-cal-day.selected {
+      background: var(--primary);
+      border-color: var(--primary);
+      color: #fff;
+    }
+
+    .mini-cal-day.selected small { color: rgba(255,255,255,0.85); }
+
+    /* Tasbih Circle */
+    .tasbih-stage {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 16px;
+      padding: 8px 0;
+    }
+
+    .tasbih-dhikr-box {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 12px 16px;
+      width: 100%;
+      text-align: center;
+    }
+
+    .tasbih-ring-btn {
+      width: 192px;
+      height: 192px;
+      border-radius: 50%;
+      background: radial-gradient(circle at 35% 30%, var(--primary-light), var(--primary));
+      color: #fff;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 12px 30px rgba(15, 76, 69, 0.35), inset 0 2px 6px rgba(255, 255, 255, 0.25);
+      border: 5px solid var(--gold-light);
+      user-select: none;
+      transition: transform 0.08s ease;
+    }
+
+    .tasbih-ring-btn:active { transform: scale(0.94); }
+    .tasbih-count-big { font-size: 2.9rem; font-weight: 800; line-height: 1.1; }
+    .tasbih-target-sub { font-size: 0.86rem; color: #f3dfb0; margin-top: 4px; }
+
+    .tasbih-controls {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+
+    /* Toast */
+    .toast {
+      position: fixed;
+      bottom: 22px;
+      left: 50%;
+      transform: translateX(-50%) translateY(90px);
+      background: #142b27;
+      color: #fff;
+      padding: 10px 18px;
+      border-radius: 99px;
+      font-size: 0.83rem;
+      font-weight: 600;
+      box-shadow: var(--shadow-lg);
+      border: 1px solid rgba(224, 184, 96, 0.4);
+      z-index: 200;
+      opacity: 0;
+      transition: all 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+      pointer-events: none;
+      white-space: nowrap;
+    }
+
+    .toast.show { transform: translateX(-50%) translateY(0); opacity: 1; }
+
+    .app-footer {
+      text-align: center;
+      font-size: 0.75rem;
+      color: var(--text-muted);
+      padding: 20px 16px 32px;
+      border-top: 1px solid var(--border);
+      margin-top: 24px;
+    }
+
+    @media (max-width: 720px) {
+      .actions-grid { grid-template-columns: 1fr; }
+      .ob-guide-grid { grid-template-columns: 1fr; }
+      .ob-commit-grid { grid-template-columns: 1fr; }
+      .mini-cal-grid { grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 4px; }
+      .mini-cal-day { min-height: 40px; padding: 5px 1px; }
+      .brand h1 { font-size: 1.04rem; }
+      .nav-tab { font-size: 0.79rem; padding: 8px 4px; }
+      .icon-btn span.hide-xs { display: none; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="app-header">
+    <div class="header-inner">
+      <div class="header-top">
+        <div class="brand">
+          <div class="brand-icon" aria-hidden="true">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+              <path d="M15.5 3.5a8.5 8.5 0 1 0 5.5 14.9A7.2 7.2 0 1 1 15.5 3.5Z" fill="#f0cf82"/>
+              <circle cx="17.5" cy="7.5" r="1.3" fill="#f0cf82"/>
+            </svg>
+          </div>
+          <div>
+            <h1>مراقبه‌ی رجب‌المرجب ۱۴۴۸</h1>
+            <div class="brand-sub">جمعه ۲۰ آذر تا شنبه ۱۹ دی</div>
+          </div>
+        </div>
+        <div class="header-actions">
+          <button type="button" class="icon-btn" id="btnOpenPlanSetup" title="تنظیم برنامه شخصی، روزه‌داری و فونت">
+            <span>⚙️</span><span>برنامه من</span>
+          </button>
+          <button type="button" class="icon-btn" id="btnHadithQuick" title="متن کامل حدیث فرشته‌ی داعی">
+            <span>📜</span><span class="hide-xs">حدیث رجب</span>
+          </button>
+          <button type="button" class="icon-btn" id="btnBackupModal" title="پشتیبان‌گیری و بازیابی">
+            <span>💾</span><span class="hide-xs">بکاپ</span>
+          </button>
+          <button type="button" class="icon-btn" id="btnThemeToggle" title="تغییر تم شب و روز" aria-label="تغییر تم شب و روز">
+            <span id="themeIcon">🌙</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Upgraded Personalized Monthly Progress Bar -->
+      <div class="pro-progress-card">
+        <div class="pro-progress-top">
+          <div class="pro-progress-title">
+            <span>🌙</span>
+            <span>پیشرفت برنامه‌ی ماه رجب من</span>
+          </div>
+          <div class="pro-progress-meta">
+            <span id="statPlanCounts">۰ از ۱۸۰ عمل برنامه‌ریزی‌شده</span>
+            <span class="pro-pct-badge" id="statMonthPct">۰٪</span>
+          </div>
+        </div>
+        <div class="pro-bar-track" aria-label="نوار پیشرفت ماه رجب">
+          <div class="pro-bar-fill" id="monthProgressFill"></div>
+        </div>
+        <div class="pro-progress-bottom">
+          <span id="statPlanSummary">برنامه شما: ۶ عمل اصلی روزانه</span>
+          <span id="statFastingSummary">روزه‌داری: بعداً تصمیم می‌گیرم</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Sticky Clean 3-Tab Navigation -->
+  <div class="main-nav-wrap">
+    <nav class="main-nav" aria-label="ناوبری اصلی">
+      <div class="nav-tabs" role="tablist">
+        <button type="button" class="nav-tab active" data-view="daily" role="tab" aria-selected="true">
+          <span>🗓️</span><span>امروز</span>
+        </button>
+        <button type="button" class="nav-tab" data-view="grid" role="tab" aria-selected="false">
+          <span>📊</span><span>جدول ماه</span>
+        </button>
+        <button type="button" class="nav-tab" data-view="library" role="tab" aria-selected="false">
+          <span>📖</span><span>ادعیه و روایات</span>
+        </button>
+      </div>
+    </nav>
+  </div>
+
+  <!-- Main Content -->
+  <main class="container">
+
+    <!-- VIEW 1: DAILY -->
+    <section id="view-daily" class="view-panel active">
+      <div class="day-strip-card">
+        <div class="day-strip-header">
+          <div class="day-nav-controls">
+            <button type="button" class="day-arrow" id="btnPrevDay" title="روز قبل" aria-label="روز قبل">→</button>
+            <div>
+              <div class="current-day-title" id="selectedDayTitle">جمعه، ۱ رجب ۱۴۴۸</div>
+              <div class="current-day-shamsi" id="selectedDayShamsi">۲۰ آذر</div>
+            </div>
+            <button type="button" class="day-arrow" id="btnNextDay" title="روز بعد" aria-label="روز بعد">←</button>
+          </div>
+          <div id="selectedDayBadges" style="display:flex;gap:6px;flex-wrap:wrap;"></div>
+        </div>
+
+        <div class="day-pills" id="dayPillsContainer"></div>
+        <div id="occasionBannerSlot"></div>
+      </div>
+
+      <!-- Daily Hadith Reminder of Angel Daa'i -->
+      <div class="daily-hadith-card" id="dailyHadithCard">
+        <div class="daily-hadith-top">
+          <div class="daily-hadith-label">
+            <span>✨</span>
+            <span>یادآوری روزانه • حدیث فرشته‌ی «داعی»</span>
+            <span class="badge-chip badge-gold" id="dailyHadithStepBadge">فراز ۱ از ۵</span>
+          </div>
+          <div class="daily-hadith-nav">
+            <button type="button" class="hadith-mini-btn" id="btnPrevHadithSeg" title="فراز قبل" aria-label="فراز قبل">→</button>
+            <button type="button" class="hadith-mini-btn" id="btnNextHadithSeg" title="فراز بعد" aria-label="فراز بعد">←</button>
+          </div>
+        </div>
+        <div class="daily-hadith-arabic" id="dailyHadithArabic"></div>
+        <div class="daily-hadith-fa" id="dailyHadithFa"></div>
+        <div class="daily-hadith-footer">
+          <span style="font-size:0.73rem;color:var(--text-muted);">بحارالأنوار، ج ۹۵، ص ۳۷۷</span>
+          <button type="button" class="card-btn card-btn-tasbih" id="btnOpenFullHadith">
+            <span>📜</span><span>مطالعه متن کامل حدیث</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- PRIMARY ZONE: User's Selected Core Commitments -->
+      <div class="zone-header">
+        <div class="zone-title">
+          <span>⭐</span>
+          <span>برنامه‌ی اصلی امروز من</span>
+          <span class="badge-chip badge-primary" id="dailyRemainingChip">۰ مورد باقی‌مانده</span>
+        </div>
+        <div class="filter-pills">
+          <button type="button" class="filter-pill active" data-filter="all">همه</button>
+          <button type="button" class="filter-pill" data-filter="todo">مانده</button>
+          <button type="button" class="filter-pill" data-filter="done">انجام‌شده</button>
+        </div>
+      </div>
+
+      <div class="actions-grid" id="coreActionsGrid"></div>
+
+      <!-- SECONDARY ZONE: Optional / Other Recommended Acts (Collapsible) -->
+      <div class="section-card" id="optionalActsSection">
+        <div class="section-card-header" id="toggleOptionalActs">
+          <div class="section-card-title">
+            <span>🌿</span>
+            <span>سایر اعمال مستحب ماه رجب (اختیاری)</span>
+            <span class="badge-chip badge-gold" id="optionalActsBadge">۰ مورد</span>
+          </div>
+          <span id="optionalActsChevron" style="font-size:0.86rem;color:var(--text-muted);">◀</span>
+        </div>
+        <div id="optionalActsBody" style="display:none;margin-top:14px;">
+          <div class="actions-grid" id="optionalActionsGrid"></div>
+        </div>
+      </div>
+
+      <!-- Band 16: Morning & Evening -->
+      <div class="section-card">
+        <div class="section-card-header" id="toggleBand16">
+          <div class="section-card-title">
+            <span>🌅</span>
+            <span>۱۶. اعمال هر صبح و شام</span>
+            <span class="badge-chip badge-gold" id="band16Badge">۰ / ۱۰</span>
+          </div>
+          <span id="band16Chevron" style="font-size:0.86rem;color:var(--text-muted);">◀</span>
+        </div>
+        <div class="morning-evening-list" id="band16Body"></div>
+      </div>
+
+      <!-- Daily Spiritual Note -->
+      <div class="section-card">
+        <div class="section-card-title" style="margin-bottom:4px;">
+          <span>✍️</span>
+          <span>یادداشت و محاسبه‌ی نفس امروز</span>
+        </div>
+        <p style="font-size:0.78rem;color:var(--text-muted);">حال معنوی، حاجات یا نکات مراقبه این روز را بنویسید (خودکار ذخیره می‌شود).</p>
+        <textarea class="note-textarea" id="dailyNoteInput" placeholder="مثلاً: امروز توانستم استغفار صبح و شب را با حضور قلب بخوانم..."></textarea>
+      </div>
+    </section>
+
+    <!-- VIEW 2: FULL MONTH GRID -->
+    <section id="view-grid" class="view-panel">
+      <div class="table-toolbar">
+        <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
+          <h2 style="font-size:0.98rem;font-weight:800;">جدول ۳۰ روزه مراقبه رجب ۱۴۴۸</h2>
+          <span class="badge-chip badge-gold">★ روزه متصل پنجشنبه تا شنبه = ۹۰۰ سال عبادت</span>
+        </div>
+        <div class="filter-pills">
+          <button type="button" class="filter-pill active" data-grid-range="all">کل ماه (۱–۳۰)</button>
+          <button type="button" class="filter-pill" data-grid-range="first">نیمه اول (۱–۱۵)</button>
+          <button type="button" class="filter-pill" data-grid-range="second">نیمه دوم (۱۶–۳۰)</button>
+        </div>
+      </div>
+
+      <div class="table-wrapper">
+        <table class="month-table" id="monthTable"></table>
+      </div>
+    </section>
+
+    <!-- VIEW 3: DUA & HADITH LIBRARY -->
+    <section id="view-library" class="view-panel">
+      <div class="hadith-hero">
+        <div style="display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-bottom:10px;">
+          <h2>✨ فضیلت ماه رجب‌المرجب (حدیث فرشته‌ی «داعی»)</h2>
+          <button type="button" class="card-btn card-btn-outline" id="btnCopyFullHadithLib">📋 کپی متن کامل حدیث</button>
+        </div>
+        <p style="font-size:0.84rem;color:var(--text-muted);margin-bottom:12px;">
+          این ماه فضیلتی دارد که عقل‌ها نمی‌توانند آن را درک کنند؛ از امور مهم مراقبه‌های ماه رجب آن است که از آغاز تا پایان ماه، حدیث شریف «فرشته‌ی داعی» مرتباً یادآوری شود.
+        </p>
+        <div id="libraryHadithSegments"></div>
+        <div class="hadith-source">منبع: بحارالأنوار (ط- بیروت)، ج ۹۵، ص ۳۷۷</div>
+      </div>
+
+      <!-- Fasting Hadith Card in Library -->
+      <div class="hadith-hero" style="border-color:rgba(15,76,69,0.3);">
+        <h2 style="margin-bottom:8px;">🌙 حدیث شریف فضیلت روزه‌داری ماه رجب</h2>
+        <p style="font-size:0.88rem;line-height:1.95;text-align:justify;" id="libraryFastingHadithText"></p>
+      </div>
+
+      <div class="library-controls">
+        <input type="search" class="search-input" id="librarySearch" placeholder="جستجو در اعمال، ادعیه و روایات...">
+        <div class="font-controls">
+          <span style="color:var(--text-muted);">خط دعا:</span>
+          <button type="button" class="font-btn" id="btnFontMinus" title="کوچک‌تر">A-</button>
+          <button type="button" class="font-btn" id="btnFontReset" title="پیش‌فرض">A</button>
+          <button type="button" class="font-btn" id="btnFontPlus" title="بزرگ‌تر">A+</button>
+        </div>
+      </div>
+
+      <div class="jump-chips" id="libraryJumpChips"></div>
+      <div id="libraryList"></div>
+    </section>
+
+    <footer class="app-footer">
+      برگرفته از برگه‌ی «مراقبه‌ی رجب‌المرجب سال ۱۴۴۸ هجری قمری» (مجموعه مناهج) • تمام اطلاعات شما به‌صورت محلی در دستگاه ذخیره می‌شود.
+    </footer>
+  </main>
+
+  <!-- ==================== MODAL: ONBOARDING & PERSONAL PLAN WIZARD ==================== -->
+  <div class="modal-backdrop" id="onboardingModal" role="dialog" aria-modal="true">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div class="modal-title" id="obHeaderTitle">🌙 خوش آمدید به مراقبه‌ی رجب ۱۴۴۸</div>
+        <button type="button" class="modal-close" id="btnCloseObTop" aria-label="بستن">×</button>
+      </div>
+
+      <div class="ob-steps-bar" aria-label="مراحل راه‌اندازی">
+        <div class="ob-step-dot active" data-ob-dot="1"></div>
+        <div class="ob-step-dot" data-ob-dot="2"></div>
+        <div class="ob-step-dot" data-ob-dot="3"></div>
+        <div class="ob-step-dot" data-ob-dot="4"></div>
+      </div>
+
+      <div class="modal-body">
+        <!-- STEP 1: Welcome, Importance, App Guide & UI Font -->
+        <div class="ob-step-panel active" data-ob-step="1">
+          <div style="background:var(--gold-soft);border:1px solid rgba(184,137,46,0.35);border-right:4px solid var(--gold);border-radius:14px;padding:13px 14px;margin-bottom:14px;">
+            <p style="font-size:0.88rem;line-height:var(--ui-para-lh);text-align:justify;">
+              <strong>ماه رجب، ماه خدا و رشته‌ی اتصال بنده به پروردگار است.</strong> این ماه فضیلتی دارد که عقل‌ها از درک آن ناتوان‌اند و به همین دلیل اعمال متعددی از جمله تلاوت سوره توحید، استغفارها، تهلیل، نماز شبانه و نماز جمعه، ادعیه شریفه، روزه‌داری و صدقه در آن توصیه شده است. برای تسهیل برنامه‌ریزی و خلوت معنوی شما، این پلنر تعاملی طراحی شده است تا دقیقاً متناسب با ظرفیت خودتان پیش بروید.
+            </p>
+          </div>
+
+          <h3 style="font-size:0.88rem;font-weight:800;color:var(--primary);margin-bottom:4px;">راهنمای سریع بخش‌های برنامه:</h3>
+          <div class="ob-guide-grid">
+            <div class="ob-guide-box">
+              <div style="font-size:1.3rem;">🗓️</div>
+              <strong>بخش «امروز»</strong>
+              <span>اعمال اصلی انتخابی شما، یادآوری حدیث داعی و ذکرشمار دیجیتال</span>
+            </div>
+            <div class="ob-guide-box">
+              <div style="font-size:1.3rem;">📊</div>
+              <strong>بخش «جدول ماه»</strong>
+              <span>نمای کلی ۳۰ روزه برای رصد پیشرفت کل ماه در یک نگاه</span>
+            </div>
+            <div class="ob-guide-box">
+              <div style="font-size:1.3rem;">📖</div>
+              <strong>«ادعیه و روایات»</strong>
+              <span>متن کامل و اعراب‌گذاری‌شده همه ۱۷ عمل، دعا و روایت</span>
+            </div>
+          </div>
+
+          <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-top:14px;">
+            <div>
+              <h3 style="font-size:0.88rem;font-weight:800;color:var(--primary);">انتخاب فونت و سایز رابط کاربری:</h3>
+              <p style="font-size:0.74rem;color:var(--text-muted);">فونت ادعیه عربی برای خوانایی اعراب همیشه «امیری» باقی می‌ماند.</p>
+            </div>
+            <div class="font-controls" title="تنظیم اندازه فونت رابط کاربری">
+              <span style="color:var(--text-muted);font-size:0.74rem;">سایز:</span>
+              <button type="button" class="font-btn" id="btnUiFontMinus" title="کوچک‌تر">A-</button>
+              <button type="button" class="font-btn" id="btnUiFontReset" title="پیش‌فرض" style="width:auto;padding:0 8px;font-size:0.74rem;"><span id="uiFontScaleLabel">پیش‌فرض</span></button>
+              <button type="button" class="font-btn" id="btnUiFontPlus" title="بزرگ‌تر">A+</button>
+            </div>
+          </div>
+          <div class="font-picker-grid" id="obFontGrid"></div>
+        </div>
+
+        <!-- STEP 2: Choose Core Daily Commitments & Tawhid Capacity -->
+        <div class="ob-step-panel" data-ob-step="2">
+          <h3 style="font-size:0.94rem;font-weight:800;color:var(--primary);margin-bottom:4px;">کدام اعمال را می‌خواهید هر روز در «برنامه‌ی اصلی» شما باشد؟</h3>
+          <p style="font-size:0.8rem;color:var(--text-muted);line-height:1.7;margin-bottom:10px;">
+            برای جلوگیری از شلوغی صفحه، فقط مواردی که اینجا انتخاب می‌کنید در بالای صفحه امروز پررنگ نمایش داده می‌شوند و نوار پیشرفت ماهانه بر همین اساس محاسبه می‌شود. سایر اعمال همیشه در بخش «سایر اعمال مستحب» در دسترس‌اند.
+          </p>
+
+          <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:10px;">
+            <button type="button" class="filter-pill" id="btnPresetLight">✨ پیشنهادی سبک (۶ عمل)</button>
+            <button type="button" class="filter-pill" id="btnPresetAll">✅ انتخاب همه اعمال</button>
+          </div>
+
+          <!-- Tawhid Capacity Choice -->
+          <div style="background:var(--bg);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin-bottom:10px;display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;">
+            <div>
+              <div style="font-size:0.84rem;font-weight:700;">ظرفیت تلاوت سوره‌ی توحید در کل ماه:</div>
+              <div style="font-size:0.74rem;color:var(--text-muted);">۱٬۰۰۰تایی (روزانه ۲۰، جمعه ۱۰۰) یا ۱۰٬۰۰۰تایی (روزانه ۳۸۰، جمعه ۱۰۰)</div>
+            </div>
+            <div style="display:flex;gap:6px;">
+              <button type="button" class="filter-pill" data-ob-tawhid="1000">۱٬۰۰۰تایی</button>
+              <button type="button" class="filter-pill" data-ob-tawhid="10000">۱۰٬۰۰۰تایی</button>
+            </div>
+          </div>
+
+          <div class="ob-commit-grid" id="obCommitGrid"></div>
+        </div>
+
+        <!-- STEP 3: Fasting Planner + Fasting Hadith -->
+        <div class="ob-step-panel" data-ob-step="3">
+          <h3 style="font-size:0.94rem;font-weight:800;color:var(--primary);margin-bottom:8px;">🌙 برنامه‌ریزی روزه‌داری ماه رجب</h3>
+          <div class="fasting-hadith-box" id="obFastingHadithBox"></div>
+
+          <div class="fasting-milestones" id="obFastingMilestones"></div>
+
+          <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:10px;">
+            <button type="button" class="filter-pill" id="btnFastModeSelect">🗓️ انتخاب روزهای روزه‌داری</button>
+            <button type="button" class="filter-pill" id="btnFastModeLater">⏳ بعداً تصمیم می‌گیرم</button>
+          </div>
+
+          <div id="obFastingCalendarWrap">
+            <div style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:8px;">
+              <button type="button" class="card-btn card-btn-outline" id="btnFastAyyam">ایام‌البیض (۱۳ تا ۱۵)</button>
+              <button type="button" class="card-btn card-btn-outline" id="btnFastTriplet1">سه‌روزه متصل (۷ تا ۹ ★)</button>
+              <button type="button" class="card-btn card-btn-outline" id="btnFastClear">پاک کردن انتخاب‌ها</button>
+            </div>
+            <div class="mini-cal-weekdays" aria-hidden="true">
+              <div class="mini-cal-wd">شنبه</div>
+              <div class="mini-cal-wd">۱ش</div>
+              <div class="mini-cal-wd">۲ش</div>
+              <div class="mini-cal-wd">۳ش</div>
+              <div class="mini-cal-wd">۴ش</div>
+              <div class="mini-cal-wd">۵ش</div>
+              <div class="mini-cal-wd fri">جمعه</div>
+            </div>
+            <div class="mini-cal-grid" id="obFastingCalGrid"></div>
+          </div>
+
+          <div id="obFastingLaterNote" style="display:none;background:var(--bg);border:1px dashed var(--border);border-radius:12px;padding:12px;font-size:0.82rem;color:var(--text-muted);">
+            اشکالی ندارد! هر زمان در طول ماه تصمیم گرفتید روزه بگیرید، هم می‌توانید مستقیماً در هر روز تیک «روزه گرفتم» یا «تسبیحات جایگزین (۱۰۰ بار)» را بزنید و هم از دکمه «⚙️ برنامه من» روزهای دلخواه را اضافه کنید.
+          </div>
+        </div>
+
+        <!-- STEP 4: Summary -->
+        <div class="ob-step-panel" data-ob-step="4">
+          <div style="text-align:center;padding:8px 0 14px;">
+            <div style="font-size:2.2rem;margin-bottom:6px;">✨</div>
+            <h3 style="font-size:1.05rem;font-weight:800;color:var(--primary);">برنامه شخصی مراقبه‌ی رجب شما آماده است</h3>
+            <p style="font-size:0.82rem;color:var(--text-muted);margin-top:4px;">هر زمان بخواهید از دکمه «⚙️ برنامه من» در بالای صفحه می‌توانید این تنظیمات را تغییر دهید.</p>
+          </div>
+          <div id="obSummaryBox" style="background:var(--bg);border:1px solid var(--border);border-radius:14px;padding:14px;display:flex;flex-direction:column;gap:10px;font-size:0.86rem;"></div>
+        </div>
+      </div>
+
+      <div class="modal-footer">
+        <button type="button" class="btn-secondary" id="btnObPrev">→ مرحله قبل</button>
+        <div style="display:flex;gap:8px;">
+          <button type="button" class="btn-primary" id="btnObNext">مرحله بعد ←</button>
+          <button type="button" class="btn-primary" id="btnObFinish" style="display:none;">✨ شروع مراقبه‌ی ماه رجب</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL: DUA READER -->
+  <div class="modal-backdrop" id="duaModal" role="dialog" aria-modal="true">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div class="modal-title" id="duaModalTitle">متن دعا</div>
+        <div style="display:flex;align-items:center;gap:6px;">
+          <button type="button" class="font-btn" id="modalFontMinus" title="کوچک‌تر">A-</button>
+          <button type="button" class="font-btn" id="modalFontPlus" title="بزرگ‌تر">A+</button>
+          <button type="button" class="modal-close" data-close-modal="duaModal" aria-label="بستن">×</button>
+        </div>
+      </div>
+      <div class="modal-body" id="duaModalBody"></div>
+      <div class="modal-footer">
+        <button type="button" class="btn-secondary" id="btnCopyDua">📋 کپی متن دعا</button>
+        <button type="button" class="btn-primary" id="btnMarkDoneFromModal">✓ ثبت به عنوان انجام‌شده</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL: DIGITAL TASBIH -->
+  <div class="modal-backdrop" id="tasbihModal" role="dialog" aria-modal="true">
+    <div class="modal-dialog small">
+      <div class="modal-header">
+        <div class="modal-title" id="tasbihModalTitle">ذکرشمار دیجیتال</div>
+        <button type="button" class="modal-close" data-close-modal="tasbihModal" aria-label="بستن">×</button>
+      </div>
+      <div class="modal-body">
+        <div class="tasbih-stage">
+          <div class="tasbih-dhikr-box">
+            <div class="arabic-text" id="tasbihDhikrText" style="text-align:center;font-size:1.22rem;line-height:2;"></div>
+            <div id="tasbihHintText" style="font-size:0.78rem;color:var(--text-muted);margin-top:4px;"></div>
+          </div>
+          <button type="button" class="tasbih-ring-btn" id="tasbihTapBtn">
+            <span class="tasbih-count-big" id="tasbihCountVal">۰</span>
+            <span class="tasbih-target-sub" id="tasbihTargetVal">از ۱۰۰</span>
+          </button>
+          <div class="tasbih-controls">
+            <button type="button" class="btn-secondary" id="tasbihMinusBtn">-۱</button>
+            <button type="button" class="btn-secondary" id="tasbihPlus10Btn">+۱۰</button>
+            <button type="button" class="btn-secondary" id="tasbihFillBtn">تکمیل هدف</button>
+            <button type="button" class="btn-danger" id="tasbihResetBtn">صفر کردن</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL: FULL HADITH OF ANGEL DAA'I -->
+  <div class="modal-backdrop" id="hadithModal" role="dialog" aria-modal="true">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div class="modal-title">📜 حدیث شریف فرشته‌ی «داعی» (فضیلت ماه رجب)</div>
+        <div style="display:flex;align-items:center;gap:6px;">
+          <button type="button" class="font-btn" id="hadithFontMinus" title="کوچک‌تر">A-</button>
+          <button type="button" class="font-btn" id="hadithFontPlus" title="بزرگ‌تر">A+</button>
+          <button type="button" class="modal-close" data-close-modal="hadithModal" aria-label="بستن">×</button>
+        </div>
+      </div>
+      <div class="modal-body">
+        <p style="font-size:0.85rem;color:var(--text-muted);margin-bottom:14px;line-height:1.85;background:var(--gold-soft);padding:10px 14px;border-radius:12px;border:1px solid rgba(184,137,46,0.3);">
+          این ماه فضیلتی دارد که عقل‌ها نمی‌توانند آن را درک کنند؛ از امور مهم مراقبه‌های ماه رجب آن است که از آغاز تا پایانش، حدیث «فرشته‌ی داعی» مرتباً یادآوری شود.
+        </p>
+        <div id="hadithModalSegments"></div>
+        <div class="hadith-source" style="margin-top:12px;">پیامبر اکرم (صلی‌الله‌علیه‌وآله‌وسلم) • بحارالأنوار (ط- بیروت)، ج ۹۵، ص ۳۷۷</div>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn-secondary" id="btnCopyFullHadithModal">📋 کپی متن کامل حدیث</button>
+        <button type="button" class="btn-primary" data-close-modal="hadithModal">بستن</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL: BACKUP & SETTINGS -->
+  <div class="modal-backdrop" id="backupModal" role="dialog" aria-modal="true">
+    <div class="modal-dialog small">
+      <div class="modal-header">
+        <div class="modal-title">💾 ذخیره‌سازی و پشتیبان‌گیری</div>
+        <button type="button" class="modal-close" data-close-modal="backupModal" aria-label="بستن">×</button>
+      </div>
+      <div class="modal-body" style="display:flex;flex-direction:column;gap:14px;">
+        <p style="font-size:0.84rem;color:var(--text-muted);line-height:1.8;">
+          تیک‌ها، برنامه شخصی، شمارنده‌ها و یادداشت‌های شما به‌صورت خودکار در حافظه‌ی مرورگر ذخیره می‌شوند. برای انتقال یا اطمینان بیشتر، فایل پشتیبان دانلود کنید.
+        </p>
+        <button type="button" class="btn-primary" id="btnExportJson" style="justify-content:center;">⬇️ دانلود فایل پشتیبان (JSON)</button>
+        <label class="btn-secondary" style="justify-content:center;cursor:pointer;">
+          ⬆️ بازیابی از فایل پشتیبان
+          <input type="file" id="importJsonInput" accept="application/json,.json" style="display:none;">
+        </label>
+        <div style="border-top:1px solid var(--border);padding-top:12px;">
+          <button type="button" class="btn-danger" id="btnAskReset" style="width:100%;justify-content:center;">🗑️ پاک کردن تمام تیک‌ها و شروع مجدد</button>
+          <div id="resetConfirmBox" style="display:none;margin-top:10px;padding:10px;border-radius:10px;background:var(--danger-soft);text-align:center;">
+            <p style="font-size:0.8rem;color:var(--danger);font-weight:700;margin-bottom:8px;">آیا مطمئن هستید؟ تمام تیک‌ها و یادداشت‌ها پاک می‌شوند.</p>
+            <div style="display:flex;gap:8px;justify-content:center;">
+              <button type="button" class="btn-danger" id="btnConfirmReset">بله، پاک شود</button>
+              <button type="button" class="btn-secondary" id="btnCancelReset">انصراف</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast"></div>
+
+  <script>
+    (function () {
+      'use strict';
+
+      // ============================================================
+      // 1. VERIFIED DATA (PDF + USER HADITHS + UI FONTS)
+      // ============================================================
+
+      const PERSIAN_DIGITS = ['۰', '۱', '۲', '۳', '۴', '۵', '۶', '۷', '۸', '۹'];
+      function toFa(num) {
+        return String(num).replace(/\d/g, d => PERSIAN_DIGITS[Number(d)]);
+      }
+
+      const UI_FONTS = [
+        { id: 'vazirmatn', name: 'وزیرمتن (Vazirmatn)', sample: 'ساده، مدرن و خوانا', stack: "'Vazirmatn', system-ui, sans-serif", basePx: 16 },
+        { id: 'estedad',   name: 'استعداد (Estedad)',   sample: 'هندسی، منظم و چشم‌نواز', stack: "'Estedad', 'Vazirmatn', sans-serif", basePx: 16 },
+        { id: 'parastoo',  name: 'پرستو (Parastoo)',   sample: 'کلاسیک، کتابی و آرامش‌بخش', stack: "'Parastoo Variable', 'Parastoo', 'Vazirmatn', serif", basePx: 21 },
+        { id: 'mirza',     name: 'میرزا (Mirza)',       sample: 'اصیل، سنتی و ادبی', stack: "'Mirza', 'Vazirmatn', serif", basePx: 19 }
+      ];
+
+      const FASTING_HADITH = 'هركس روزى از روزهاى رجب را، از اوّل يا وسط و آخرش روزه بگيرد، خداوند بهشت را بر او واجب مى‌كند و او را در بهشت، همراه ما، در درجۀ ما قرار مى‌دهد و هركس، دو روز از رجب را روزه بدارد، به او گفته مى‌شود: عمل را از سر بگير كه به تحقيق، هر چه از تو گذشته است، بخشيده شد. و هركس كه سه روز از ماه رجب را روزه بدارد، گفته مى‌شود: به تحقيق، هر آنچه از تو گذشته، بخشيده شد و هر آنچه كه باقى مانده. پس، از برادران گناهكارت و هر آشنايى، هركس را كه مى‌خواهى شفاعت كن! و هركس كه هفت روز از رجب را روزه بدارد، ابواب هفتگانۀ جهنّم، به رويش بسته مى‌شود و هركس كه هشت روز از اين ماه را روزه بگيرد، درهاى هشت‌گانه بهشت، به رويش باز مى‌شود و او، از هر كدام كه بخواهد، داخل مى‌گردد.';
+
+      const HADITH_DAEE_SEGMENTS = [
+        {
+          ar: 'إِنَّ اللَّهَ تَعَالَى نَصَبَ فِي السَّمَاءِ السَّابِعَةِ مَلَكاً يُقَالُ لَهُ الدَّاعِي',
+          fa: 'خداوند متعال در آسمان هفتم فرشته‌اى را گمارده است كه به او «داعى» گفته مى‌شود.'
+        },
+        {
+          ar: 'فَإِذَا دَخَلَ شَهْرُ رَجَبٍ يُنَادِي ذَلِكَ الْمَلَكُ كُلَّ لَيْلَةٍ مِنْهُ إِلَى الصَّبَاحِ طُوبَى لِلذَّاكِرِينَ طُوبَى لِلطَّائِعِينَ',
+          fa: 'هنگامى كه ماه رجب وارد مى‌شود، آن فرشته در هر شب از آن تا صبح ندا در مى‌دهد: «خوشا به حال ذاكران! خوشا به حال اطاعت‌كنندگان!»'
+        },
+        {
+          ar: 'وَ يَقُولُ اللَّهُ تَعَالَى أَنَا جَلِيسُ مَنْ جَالَسَنِي وَ مُطِيعُ مَنْ أَطَاعَنِي وَ غَافِرُ مَنِ اسْتَغْفَرَنِي',
+          fa: 'و خداوند متعال خود مى‌فرمايد: «من هم‌نشين هركس هستم كه هم‌نشين من باشد و مطيع هركس هستم كه از من اطاعت كند و آمرزنده‌ى هركس هستم كه از من آمرزش بطلبد.»'
+        },
+        {
+          ar: 'الشَّهْرُ شَهْرِي وَ الْعَبْدُ عَبْدِي وَ الرَّحْمَةُ رَحْمَتِي فَمَنْ دَعَانِي فِي هَذَا الشَّهْرِ أَجَبْتُهُ وَ مَنْ سَأَلَنِي أَعْطَيْتُهُ',
+          fa: 'ماه، ماه من است و بنده، بنده‌ام و رحمت، رحمتم. بنابراين، هركس در اين ماه مرا بخواند، به او پاسخ مثبت مى‌دهم و هركس از من چيزى بخواهد، به او عطا مى‌كنم.'
+        },
+        {
+          ar: 'وَ مَنِ اسْتَهْدَانِي هَدَيْتُهُ وَ جَعَلْتُ هَذَا الشَّهْرَ حَبْلًا بَيْنِي وَ بَيْنَ عِبَادِي فَمَنِ اعْتَصَمَ بِهِ وَصَلَ إِلَيَّ',
+          fa: 'و هركس از من طلب هدايت كند، هدايتش مى‌نمايم و من اين ماه را به عنوان رشته‌ى ارتباط ميان خود و بندگانم قرار داده‌ام، هركس به آن چنگ بزند، به من می‌رسد.'
+        }
+      ];
+
+      function getFullHadithCopyText() {
+        return 'حدیث شریف فرشته‌ی داعی (بحارالأنوار، ج ۹۵، ص ۳۷۷):\n\n' +
+          HADITH_DAEE_SEGMENTS.map(s => s.ar + '\n' + s.fa).join('\n\n');
+      }
+
+      const DAYS = [
+        { day: 1,  weekday: 'جمعه',     shamsi: '۲۰ آذر', isFriday: true,  isTriplet: false, occasion: 'ولادت امام محمد باقر (ع)' },
+        { day: 2,  weekday: 'شنبه',     shamsi: '۲۱ آذر', isFriday: false, isTriplet: false, occasion: '' },
+        { day: 3,  weekday: 'یکشنبه',   shamsi: '۲۲ آذر', isFriday: false, isTriplet: false, occasion: 'شهادت امام علی‌النقی (ع)' },
+        { day: 4,  weekday: 'دوشنبه',   shamsi: '۲۳ آذر', isFriday: false, isTriplet: false, occasion: '' },
+        { day: 5,  weekday: 'سه‌شنبه',  shamsi: '۲۴ آذر', isFriday: false, isTriplet: false, occasion: '' },
+        { day: 6,  weekday: 'چهارشنبه', shamsi: '۲۵ آذر', isFriday: false, isTriplet: false, occasion: '' },
+        { day: 7,  weekday: 'پنجشنبه',  shamsi: '۲۶ آذر', isFriday: false, isTriplet: true,  occasion: '' },
+        { day: 8,  weekday: 'جمعه',     shamsi: '۲۷ آذر', isFriday: true,  isTriplet: true,  occasion: '' },
+        { day: 9,  weekday: 'شنبه',     shamsi: '۲۸ آذر', isFriday: false, isTriplet: true,  occasion: '' },
+        { day: 10, weekday: 'یکشنبه',   shamsi: '۲۹ آذر', isFriday: false, isTriplet: false, occasion: 'ولادت امام جواد (ع)' },
+        { day: 11, weekday: 'دوشنبه',   shamsi: '۳۰ آذر', isFriday: false, isTriplet: false, occasion: '' },
+        { day: 12, weekday: 'سه‌شنبه',  shamsi: '۱ دی',   isFriday: false, isTriplet: false, occasion: '' },
+        { day: 13, weekday: 'چهارشنبه', shamsi: '۲ دی',   isFriday: false, isTriplet: false, occasion: 'ولادت امیرالمؤمنین (ع)، آغاز ایام‌البیض و اعتکاف' },
+        { day: 14, weekday: 'پنجشنبه',  shamsi: '۳ دی',   isFriday: false, isTriplet: true,  occasion: 'ایام‌البیض' },
+        { day: 15, weekday: 'جمعه',     shamsi: '۴ دی',   isFriday: true,  isTriplet: true,  occasion: 'وفات حضرت زینب (س) • ایام‌البیض' },
+        { day: 16, weekday: 'شنبه',     shamsi: '۵ دی',   isFriday: false, isTriplet: true,  occasion: 'خروج حضرت فاطمه بنت اسد (س) به همراه امام علی (ع) از کعبه' },
+        { day: 17, weekday: 'یکشنبه',   shamsi: '۶ دی',   isFriday: false, isTriplet: false, occasion: '' },
+        { day: 18, weekday: 'دوشنبه',   shamsi: '۷ دی',   isFriday: false, isTriplet: false, occasion: '' },
+        { day: 19, weekday: 'سه‌شنبه',  shamsi: '۸ دی',   isFriday: false, isTriplet: false, occasion: '' },
+        { day: 20, weekday: 'چهارشنبه', shamsi: '۹ دی',   isFriday: false, isTriplet: false, occasion: '' },
+        { day: 21, weekday: 'پنجشنبه',  shamsi: '۱۰ دی',  isFriday: false, isTriplet: true,  occasion: '' },
+        { day: 22, weekday: 'جمعه',     shamsi: '۱۱ دی',  isFriday: true,  isTriplet: true,  occasion: '' },
+        { day: 23, weekday: 'شنبه',     shamsi: '۱۲ دی',  isFriday: false, isTriplet: true,  occasion: '' },
+        { day: 24, weekday: 'یکشنبه',   shamsi: '۱۳ دی',  isFriday: false, isTriplet: false, occasion: '' },
+        { day: 25, weekday: 'دوشنبه',   shamsi: '۱۴ دی',  isFriday: false, isTriplet: false, occasion: 'شهادت امام کاظم (ع)' },
+        { day: 26, weekday: 'سه‌شنبه',  shamsi: '۱۵ دی',  isFriday: false, isTriplet: false, occasion: 'وفات حضرت ابوطالب (ع)' },
+        { day: 27, weekday: 'چهارشنبه', shamsi: '۱۶ دی',  isFriday: false, isTriplet: false, occasion: 'بعثت پیامبر اکرم (ص)' },
+        { day: 28, weekday: 'پنجشنبه',  shamsi: '۱۷ دی',  isFriday: false, isTriplet: true,  occasion: 'آغاز حرکت امام حسین (ع)' },
+        { day: 29, weekday: 'جمعه',     shamsi: '۱۸ دی',  isFriday: true,  isTriplet: true,  occasion: '' },
+        { day: 30, weekday: 'شنبه',     shamsi: '۱۹ دی',  isFriday: false, isTriplet: true,  occasion: 'روز آخر ماه رجب (ختم استغفار ۲ به صدقه)' }
+      ];
+
+      const ACTIONS = [
+        {
+          id: 'a1', num: 1, shortTitle: 'سوره‌ی توحید', title: 'سوره‌ی توحید',
+          type: 'counted',
+          getTarget: (dayObj, mode) => dayObj.isFriday ? 100 : (mode === 10000 ? 380 : 20),
+          dhikrShort: 'بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيمِ ﴿١﴾ قُلْ هُوَ اللّٰهُ أَحَدٌ ﴿٢﴾ اللّٰهُ الصَّمَدُ ﴿٣﴾ لَمْ يَلِدْ وَلَمْ يُولَدْ ﴿٤﴾ وَلَمْ يَكُنْ لَهُ كُفُواً أَحَدٌ',
+          desc: 'به دو طریق وارد شده است: ۱۰۰۰ مرتبه در کل ماه و ۱۰٬۰۰۰ مرتبه در کل ماه. طبق ظرفیت خود انتخاب کنید:\n• ۱۰۰۰ مرتبه: روزانه ۲۰ مرتبه، روزهای جمعه ۱۰۰ مرتبه.\n• ۱۰٬۰۰۰ مرتبه: روزانه ۳۸۰ مرتبه، روزهای جمعه ۱۰۰ مرتبه.',
+          dua: ''
+        },
+        {
+          id: 'a2', num: 2, shortTitle: 'تهلیل ۱', title: 'تهلیل ۱',
+          type: 'counted',
+          getTarget: (dayObj) => dayObj.day === 30 ? 14 : 34,
+          dhikrShort: 'لَا إِلٰهَ إِلَّا اللّٰهُ',
+          desc: '۱۰۰۰ مرتبه در کل ماه؛ روزانه ۳۴ بار، روز آخر ۱۴ بار.',
+          dua: 'لَا إِلٰهَ إِلَّا اللّٰهُ'
+        },
+        {
+          id: 'a3', num: 3, shortTitle: 'استغفار ۱', title: 'استغفار ۱ (صبح و شب)',
+          type: 'dual_morning_evening',
+          getTarget: () => 70,
+          dhikrShort: 'أَسْتَغْفِرُ اللّٰهَ وَأَتُوبُ إِلَيْهِ',
+          desc: 'دو نوبت (صبح و شب)، در هر نوبت ۷۰ مرتبه و پس از آن، دست‌ها را بلند کنید و یک مرتبه بگویید:',
+          dua: 'أَسْتَغْفِرُ اللّٰهَ وَأَتُوبُ إِلَيْهِ (۷۰ مرتبه)\n\nپس از آن، دست‌ها را بلند کنید و یک مرتبه بگویید:\nاللّٰهُمَّ اغْفِرْ لِي وَتُبْ عَلَيَّ.'
+        },
+        {
+          id: 'a4', num: 4, shortTitle: 'استغفار ۲', title: 'استغفار ۲',
+          type: 'counted',
+          getTarget: (dayObj) => dayObj.day === 30 ? 23 : 13,
+          dhikrShort: 'أَسْتَغْفِرُ اللّٰهَ الَّذِي لا إِلٰهَ إِلّا هُوَ، وَحْدَهُ لا شَرِيكَ لَهُ وَأَتُوبُ إِلَيْهِ',
+          desc: '۴۰۰ مرتبه در کل ماه: روزانه ۱۳ بار، روز آخر ۲۳ بار و این عمل را به صدقه ختم کنید.',
+          dua: 'أَسْتَغْفِرُ اللّٰهَ الَّذِي لا إِلٰهَ إِلّا هُوَ، وَحْدَهُ لا شَرِيكَ لَهُ وَأَتُوبُ إِلَيْهِ'
+        },
+        {
+          id: 'a5', num: 5, shortTitle: 'استغفار ۳', title: 'استغفار ۳',
+          type: 'counted',
+          getTarget: (dayObj) => dayObj.day === 30 ? 14 : 34,
+          dhikrShort: 'أَسْتَغْفِرُ اللّٰهَ ذَا الْجَلالِ وَالْإِكْرَامِ مِنْ جَمِيعِ الذُّنُوبِ وَالْآثَامِ',
+          desc: '۱۰۰۰ مرتبه در کل ماه: روزانه ۳۴ بار، روز آخر ۱۴ بار.',
+          dua: 'أَسْتَغْفِرُ اللّٰهَ ذَا الْجَلالِ وَالْإِكْرَامِ مِنْ جَمِيعِ الذُّنُوبِ وَالْآثَامِ'
+        },
+        {
+          id: 'a6', num: 6, shortTitle: 'نماز ماه رجب', title: 'نماز ماه رجب',
+          type: 'simple',
+          desc: '۶۰ رکعت؛ هر شب ۲ رکعت: در هر رکعت یک مرتبه سوره‌ی حمد، سه مرتبه سوره‌ی کافرون و یک مرتبه سوره‌ی توحید. پس از سلام نماز، این دعا خوانده شود و سپس دست‌ها را به صورت بکشید.',
+          hadith: 'رسول خدا (صلی‌الله‌علیه‌وآله‌وسلم) فرمود: هر کس این عمل را به جا آورد، خداوند دعایش را مستجاب گرداند.',
+          dua: 'لا إِلٰهَ إِلّا اللّٰهُ وَحْدَهُ لا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ يُحْيِي وَيُمِيتُ وَهُوَ حَيٌّ لا يَمُوتُ بِيَدِهِ الْخَيْرُ وَهُوَ عَلَىٰ كُلِّ شَيْءٍ قَدِيرٌ وَإِلَيْهِ الْمَصِيرُ وَلا حَوْلَ وَلا قُوَّةَ إِلّا بِاللّٰهِ الْعَلِيِّ الْعَظِيمِ اللّٰهُمَّ صَلِّ عَلَىٰ مُحَمَّدٍ النَّبِيِّ الْأُمِّيِّ وَآلِهِ.'
+        },
+        {
+          id: 'a7', num: 7, shortTitle: 'تهلیل ۲', title: 'تهلیل ۲ (شبانه)',
+          type: 'counted',
+          getTarget: () => 1000,
+          dhikrShort: 'لَا إِلٰهَ إِلَّا اللّٰهُ',
+          desc: 'هر شب ۱۰۰۰ مرتبه «لا إله إلا الله».',
+          dua: 'لَا إِلٰهَ إِلَّا اللّٰهُ'
+        },
+        {
+          id: 'a8', num: 8, shortTitle: 'یا من أرجوه...', title: 'دعای «يَا مَنْ أَرْجُوهُ»',
+          type: 'simple',
+          desc: 'دعای شریف روزانه ماه رجب.',
+          dua: 'يَا مَنْ أَرْجُوهُ لِكُلِّ خَيْرٍ، وَآمَنُ سَخَطَهُ عِنْدَ كُلِّ شَرٍّ، يَا مَنْ يُعْطِي الْكَثِيرَ بِالْقَلِيلِ، يَا مَنْ يُعْطِي مَنْ سَأَلَهُ، يَا مَنْ يُعْطِي مَنْ لَمْ يَسْأَلْهُ وَمَنْ لَمْ يَعْرِفْهُ تَحَنُّناً مِنْهُ وَرَحْمَةً، أَعْطِنِي بِمَسْأَلَتِي إِيَّاكَ جَمِيعَ خَيْرِ الدُّنْيَا وَجَمِيعَ خَيْرِ الْآخِرَةِ، وَاصْرِفْ عَنِّي بِمَسْأَلَتِي إِيَّاكَ جَمِيعَ شَرِّ الدُّنْيَا وَشَرِّ الْآخِرَةِ، فَإِنَّهُ غَيْرُ مَنْقُوصٍ مَا أَعْطَيْتَ، وَزِدْنِي مِنْ فَضْلِكَ يَا كَرِيمُ. يَا ذَا الْجَلالِ وَالْإِكْرَامِ، يَا ذَا النَّعْمَاءِ وَالْجُودِ، يَا ذَا الْمَنِّ وَالطَّوْلِ، حَرِّمْ شَيْبَتِي عَلَى النَّارِ.'
+        },
+        {
+          id: 'a9', num: 9, shortTitle: 'توقیع شریف', title: 'دعای توقیع شریف',
+          type: 'simple',
+          desc: 'دعای شریف روزانه ماه رجب (مروی از ناحیه مقدسه).',
+          dua: 'بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيمِ، اللّٰهُمَّ إِنِّي أَسْأَلُكَ بِمَعَانِي جَمِيعِ مَا يَدْعُوكَ بِهِ وُلاةُ أَمْرِكَ الْمَأْمُونُونَ عَلَىٰ سِرِّكَ، الْمُسْتَبْشِرُونَ بِأَمْرِكَ، الْوَاصِفُونَ لِقُدْرَتِكَ، الْمُعْلِنُونَ لِعَظَمَتِكَ، أَسْأَلُكَ بِمَا نَطَقَ فِيهِمْ مِنْ مَشِيَّتِكَ فَجَعَلْتَهُمْ مَعَادِنَ لِكَلِمَاتِكَ، وَأَرْكَاناً لِتَوْحِيدِكَ، وَآيَاتِكَ وَمَقَامَاتِكَ الَّتِي لا تَعْطِيلَ لَهَا فِي كُلِّ مَكَانٍ يَعْرِفُكَ بِهَا مَنْ عَرَفَكَ، لا فَرْقَ بَيْنَكَ وَبَيْنَهَا إِلّا أَنَّهُمْ عِبَادُكَ وَخَلْقُكَ، فَتْقُهَا وَرَتْقُهَا بِيَدِكَ، بَدْؤُهَا مِنْكَ وَعَوْدُهَا إِلَيْكَ، أَعْضَادٌ وَأَشْهَادٌ وَمُنَاةٌ وَأَذْوَادٌ وَحَفَظَةٌ وَرُوَّادٌ، فَبِهِمْ مَلَأْتَ سَمَاءَكَ وَأَرْضَكَ حَتَّىٰ ظَهَرَ أَنْ لا إِلٰهَ إِلّا أَنْتَ، فَبِذٰلِكَ أَسْأَلُكَ، وَبِمَوَاقِعِ الْعِزِّ مِنْ رَحْمَتِكَ وَبِمَقَامَاتِكَ وَعَلامَاتِكَ، أَنْ تُصَلِّيَ عَلَىٰ مُحَمَّدٍ وَآلِهِ وَأَنْ تَزِيدَنِي إِيمَاناً وَتَثْبِيتاً. يَا بَاطِناً فِي ظُهُورِهِ، وَظَاهِراً فِي بُطُونِهِ وَمَكْنُونِهِ، يَا مُفَرِّقاً بَيْنَ النُّورِ وَالدَّيْجُورِ، يَا مَوْصُوفاً بِغَيْرِ كُنْهٍ، وَمَعْرُوفاً بِغَيْرِ شِبْهٍ، حَادَّ كُلِّ مَحْدُودٍ، وَشَاهِدَ كُلِّ مَشْهُودٍ، وَمُوجِدَ كُلِّ مَوْجُودٍ، وَمُحْصِيَ كُلِّ مَعْدُودٍ، وَفَاقِدَ كُلِّ مَفْقُودٍ؛ لَيْسَ دُونَكَ مِنْ مَعْبُودٍ، أَهْلَ الْكِبْرِيَاءِ وَالْجُودِ، يَا مَنْ لا يُكَيَّفُ بِكَيْفٍ، وَلا يُؤَيَّنُ بِأَيْنٍ، يَا مُحْتَجِباً عَنْ كُلِّ عَيْنٍ، يَا دَيْمُومُ يَا قَيُّومُ وَعَالِمَ كُلِّ مَعْلُومٍ، صَلِّ عَلَىٰ مُحَمَّدٍ وَآلِهِ وَعَلَىٰ عِبَادِكَ الْمُنْتَجَبِينَ، وَبَشَرِكَ الْمُحْتَجِبِينَ، وَمَلائِكَتِكَ الْمُقَرَّبِينَ، وَالْبُهْمِ الصَّافِّينَ الْحَافِّينَ، وَبَارِكْ لَنَا فِي شَهْرِنَا هٰذَا الْمُرَجَّبِ الْمُكَرَّمِ، وَمَا بَعْدَهُ مِنَ الْأَشْهُرِ الْحُرُمِ، وَأَسْبِغْ عَلَيْنَا فِيهِ النِّعَمَ، وَأَجْزِلْ لَنَا فِيهِ الْقِسَمَ، وَأَبْرِرْ لَنَا فِيهِ الْقَسَمَ، بِاسْمِكَ الْأَعْظَمِ الْأَعْظَمِ الْأَجَلِّ الْأَكْرَمِ، الَّذِي وَضَعْتَهُ عَلَى النَّهَارِ فَأَضَاءَ، وَعَلَى اللَّيْلِ فَأَظْلَمَ، وَاغْفِرْ لَنَا مَا تَعْلَمُ مِنَّا وَمَا لا نَعْلَمُ، وَاعْصِمْنَا مِنَ الذُّنُوبِ خَيْرَ الْعِصَمِ، وَاكْفِنَا كَوَافِيَ قَدَرِكَ، وَامْنُنْ عَلَيْنَا بِحُسْنِ نَظَرِكَ، وَلا تَكِلْنَا إِلَىٰ غَيْرِكَ، وَلا تَمْنَعْنَا مِنْ خَيْرِكَ، وَبَارِكْ لَنَا فِيمَا كَتَبْتَهُ لَنَا مِنْ أَعْمَارِنَا، وَأَصْلِحْ لَنَا خَبِيئَةَ أَسْرَارِنَا، وَأَعْطِنَا مِنْكَ الْأَمَانَ، وَاسْتَعْمِلْنَا بِحُسْنِ الْإِيمَانِ، وَبَلِّغْنَا شَهْرَ الصِّيَامِ، وَمَا بَعْدَهُ مِنَ الْأَيَّامِ وَالْأَعْوَامِ، يَا ذَا الْجَلالِ وَالْإِكْرَامِ.'
+        },
+        {
+          id: 'a10', num: 10, shortTitle: 'یا من یملک...', title: 'دعای «يَا مَنْ يَمْلِكُ»',
+          type: 'simple',
+          desc: 'دعای شریف روزانه ماه رجب.',
+          dua: 'يَا مَنْ يَمْلِكُ حَوَائِجَ السَّائِلِينَ، وَيَعْلَمُ ضَمِيرَ الصَّامِتِينَ، لِكُلِّ مَسْأَلَةٍ مِنْكَ سَمْعٌ حَاضِرٌ، وَجَوَابٌ عَتِيدٌ. اللّٰهُمَّ وَمَوَاعِيدُكَ الصَّادِقَةُ، وَأَيَادِيكَ الْفَاضِلَةُ، وَرَحْمَتُكَ الْوَاسِعَةُ، فَأَسْأَلُكَ أَنْ تُصَلِّيَ عَلَىٰ مُحَمَّدٍ وَآلِ مُحَمَّدٍ، وَأَنْ تَقْضِيَ حَوَائِجِي لِلدُّنْيَا وَالْآخِرَةِ، إِنَّكَ عَلَىٰ كُلِّ شَيْءٍ قَدِيرٌ.'
+        },
+        {
+          id: 'a11', num: 11, shortTitle: 'خاب الوافدون', title: 'دعای «خَابَ الْوَافِدُونَ»',
+          type: 'simple',
+          desc: 'دعای شریف روزانه ماه رجب.',
+          dua: 'خَابَ الْوَافِدُونَ عَلَىٰ غَيْرِكَ، وَخَسِرَ الْمُتَعَرِّضُونَ إِلّا لَكَ، وَضَاعَ الْمُلِمُّونَ إِلّا بِكَ، وَأَجْدَبَ الْمُنْتَجِعُونَ إِلّا مَنِ انْتَجَعَ فَضْلَكَ، بَابُكَ مَفْتُوحٌ لِلرَّاغِبِينَ، وَخَيْرُكَ مَبْذُولٌ لِلطَّالِبِينَ، وَفَضْلُكَ مُبَاحٌ لِلسَّائِلِينَ، وَنَيْلُكَ مُتَاحٌ لِلْآمِلِينَ، وَرِزْقُكَ مَبْسُوطٌ لِمَنْ عَصَاكَ، وَحِلْمُكَ مُعْتَرِضٌ لِمَنْ نَاوَاكَ، عَادَتُكَ الْإِحْسَانُ إِلَى الْمُسِيئِينَ، وَسَبِيلُكَ الْإِبْقَاءُ عَلَى الْمُعْتَدِينَ. اللّٰهُمَّ فَاهْدِنِي هُدَى الْمُهْتَدِينَ، وَارْزُقْنِي اجْتِهَادَ الْمُجْتَهِدِينَ، وَلا تَجْعَلْنِي مِنَ الْغَافِلِينَ الْمُبْعَدِينَ، وَاغْفِرْ لِي يَوْمَ الدِّينِ.'
+        },
+        {
+          id: 'a12', num: 12, shortTitle: 'اللهم یا ذاالمنن', title: 'دعای «اللّٰهُمَّ يَا ذَا الْمِنَنِ»',
+          type: 'simple',
+          desc: 'دعای شریف روزانه ماه رجب.',
+          dua: 'اللّٰهُمَّ يَا ذَا الْمِنَنِ السَّابِغَةِ، وَالْآلاءِ الْوَازِعَةِ، وَالرَّحْمَةِ الْوَاسِعَةِ، وَالْقُدْرَةِ الْجَامِعَةِ، وَالنِّعَمِ الْجَسِيمَةِ، وَالْمَوَاهِبِ الْعَظِيمَةِ، وَالْأَيَادِي الْجَمِيلَةِ، وَالْعَطَايَا الْجَزِيلَةِ. يَا مَنْ لا يُنْعَتُ بِتَمْثِيلٍ، وَلا يُمَثَّلُ بِنَظِيرٍ، وَلا يُغْلَبُ بِظَهِيرٍ. يَا مَنْ خَلَقَ فَرَزَقَ، وَأَلْهَمَ فَأَنْطَقَ، وَابْتَدَعَ فَشَرَعَ، وَعَلا فَارْتَفَعَ، وَقَدَّرَ فَأَحْسَنَ، وَصَوَّرَ فَأَتْقَنَ، وَاحْتَجَّ فَأَبْلَغَ، وَأَنْعَمَ فَأَسْبَغَ، وَأَعْطَىٰ فَأَجْزَلَ، وَمَنَحَ فَأَفْضَلَ. يَا مَنْ سَمَا فِي الْعِزِّ فَفَاتَ نَوَاظِرَ الْأَبْصَارِ، وَدَنَا فِي اللُّطْفِ فَجَازَ هَوَاجِسَ الْأَفْكَارِ. يَا مَنْ تَوَحَّدَ بِالْمُلْكِ فَلا نِدَّ لَهُ فِي مَلَكُوتِ سُلْطَانِهِ، وَتَفَرَّدَ بِالْآلاءِ وَالْكِبْرِيَاءِ فَلا ضِدَّ لَهُ فِي جَبَرُوتِ شَأْنِهِ، يَا مَنْ حَارَتْ فِي كِبْرِيَاءِ هَيْبَتِهِ دَقَائِقُ لَطَائِفِ الْأَوْهَامِ، وَانْحَسَرَتْ دُونَ إِدْرَاكِ عَظَمَتِهِ خَطَائِفُ أَبْصَارِ الْأَنَامِ. يَا مَنْ عَنَتِ الْوُجُوهُ لِهَيْبَتِهِ؛ وَخَضَعَتِ الرِّقَابُ لِعَظَمَتِهِ، وَوَجِلَتِ الْقُلُوبُ مِنْ خِيفَتِهِ، أَسْأَلُكَ بِهٰذِهِ الْمِدْحَةِ الَّتِي لا تَنْبَغِي إِلّا لَكَ، وَبِمَا وَأَيْتَ بِهِ عَلَىٰ نَفْسِكَ لِدَاعِيكَ مِنَ الْمُؤْمِنِينَ، وَبِمَا ضَمِنْتَ الْإِجَابَةَ فِيهِ عَلَىٰ نَفْسِكَ لِلدَّاعِينَ، يَا أَسْمَعَ السَّامِعِينَ، وَأَبْصَرَ النَّاظِرِينَ، وَأَسْرَعَ الْحَاسِبِينَ، يَا ذَا الْقُوَّةِ الْمَتِينِ، صَلِّ عَلَىٰ مُحَمَّدٍ خَاتَمِ النَّبِيِّينَ وَعَلَىٰ أَهْلِ بَيْتِهِ، وَاقْسِمْ لِي فِي شَهْرِنَا هٰذَا خَيْرَ مَا قَسَمْتَ، وَاخْتِمْ لِي فِي قَضَائِكَ خَيْرَ مَا حَتَمْتَ، وَاخْتِمْ لِي بِالسَّعَادَةِ فِيمَنْ خَتَمْتَ، وَأَحْيِنِي مَا أَحْيَيْتَنِي مَوْفُوراً، وَأَمِتْنِي مَسْرُوراً وَمَغْفُوراً، وَتَوَلَّ أَنْتَ نَجَاتِي مِنْ مُسَاءَلَةِ الْبَرْزَخِ، وَادْرَأْ عَنِّي مُنْكَراً وَنَكِيراً، وَأَرِ عَيْنِي مُبَشِّراً وَبَشِيراً، وَاجْعَلْ لِي إِلَىٰ رِضْوَانِكَ وَجِنَانِكَ مَصِيراً، وَعَيْشاً قَرِيراً، وَمُلْكاً كَبِيراً، وَصَلِّ عَلَىٰ مُحَمَّدٍ وَآلِهِ كَثِيراً.'
+        },
+        {
+          id: 'a13', num: 13, shortTitle: 'روزه', title: 'روزه‌داری (یا تسبیحات جایگزین)',
+          type: 'fasting',
+          getTarget: () => 100,
+          dhikrShort: 'سُبْحَانَ الْإِلٰهِ الْجَلِيلِ، سُبْحَانَ مَنْ لا يَنْبَغِي التَّسْبِيحُ إِلّا لَهُ، سُبْحَانَ الْأَعَزِّ الْأَكْرَمِ، سُبْحَانَ مَنْ لَبِسَ الْعِزَّ وَهُوَ لَهُ أَهْلٌ.',
+          desc: 'روزه‌داری کل ماه چنانچه میسر باشد، ثواب فراوانی دارد.\n★ ثواب روزه‌داری متصل در روزهای پنجشنبه، جمعه و شنبه برابر است با ۹۰۰ سال عبادت.\n\nبند ۱۷ — جایگزین روزه: رسول خدا (صلی‌الله‌علیه‌وآله‌وسلم) فرمودند: هرگاه کسی نتواند در این ماه روزه بگیرد، هر روز صد مرتبه این تسبیحات را بخواند تا ثواب روزه را دریابد:',
+          dua: 'سُبْحَانَ الْإِلٰهِ الْجَلِيلِ، سُبْحَانَ مَنْ لا يَنْبَغِي التَّسْبِيحُ إِلّا لَهُ، سُبْحَانَ الْأَعَزِّ الْأَكْرَمِ، سُبْحَانَ مَنْ لَبِسَ الْعِزَّ وَهُوَ لَهُ أَهْلٌ.'
+        },
+        {
+          id: 'a14', num: 14, shortTitle: 'صدقه', title: 'صدقه',
+          type: 'sadaqah_friday',
+          desc: 'امیرالمؤمنین (ع): کسی که در ماه رجب برای رضای خداوند صدقه دهد، خداوند او را در روز قیامت در بهشت با پاداشی گرامی دارد که نه چشمی دیده باشد نه گوشی شنیده و نه به فکر کسی آمده باشد.',
+          fridayDesc: 'بند ۱۵ — نماز هر جمعه‌ی ماه رجب: چهار رکعت نماز (در قالب دو نماز دو رکعتی) بین نماز ظهر و عصر: در هر رکعت، حمد ۱ مرتبه، آیةالکرسی ۷ مرتبه و توحید ۵ مرتبه و ۱۰ مرتبه ذکر زیر:\n• ثواب: از روزی که خوانده شود، تا روز مرگ، هر روز ۱۰۰۰ حسنه برای صاحبش نوشته می‌شود.',
+          dua: 'أَسْتَغْفِرُ اللّٰهَ الَّذِي لا إِلٰهَ إِلّا هُوَ وَأَسْأَلُهُ التَّوْبَةَ.'
+        }
+      ];
+
+      const EXTRA_ITEMS_FOR_LIBRARY = [
+        {
+          num: 15,
+          title: 'نماز هر جمعه‌ی ماه رجب',
+          desc: 'چهار رکعت نماز (در قالب دو نماز دو رکعتی) بین نماز ظهر و عصر: در هر رکعت، حمد ۱ مرتبه، آیةالکرسی ۷ مرتبه و توحید ۵ مرتبه و ۱۰ مرتبه ذکر زیر:\n• ثواب: از روزی که خوانده شود، تا روز مرگ، هر روز ۱۰۰۰ حسنه برای صاحبش نوشته می‌شود.',
+          dua: 'أَسْتَغْفِرُ اللّٰهَ الَّذِي لا إِلٰهَ إِلّا هُوَ وَأَسْأَلُهُ التَّوْبَةَ.'
+        },
+        {
+          num: 16,
+          title: 'اعمال هر صبح و شام',
+          desc: 'هر صبح و شام اعمال زیر انجام شود:\nالف. هر یک از سوره‌های حمد، آیةالکرسی، کافرون، توحید، فلق و ناس: ۳ مرتبه\nب. «سُبْحَانَ اللّٰهِ وَالْحَمْدُ لِلّٰهِ وَلا إِلٰهَ إِلّا اللّٰهُ وَاللّٰهُ أَكْبَرُ وَلا حَوْلَ وَلا قُوَّةَ إِلّا بِاللّٰهِ الْعَلِيِّ الْعَظِيمِ»: ۳ مرتبه\nج. «اللّٰهُمَّ صَلِّ عَلَىٰ مُحَمَّدٍ وَآلِ مُحَمَّدٍ»: ۳ مرتبه\nد. «اللّٰهُمَّ اغْفِرْ لِلْمُؤْمِنِينَ وَالْمُؤْمِنَاتِ»: ۳ مرتبه\nهـ. «أَسْتَغْفِرُ اللّٰهَ وَأَتُوبُ إِلَيْهِ»: ۴۰۰ مرتبه',
+          dua: 'ب: سُبْحَانَ اللّٰهِ وَالْحَمْدُ لِلّٰهِ وَلا إِلٰهَ إِلّا اللّٰهُ وَاللّٰهُ أَكْبَرُ وَلا حَوْلَ وَلا قُوَّةَ إِلّا بِاللّٰهِ الْعَلِيِّ الْعَظِيمِ (۳ مرتبه)\nج: اللّٰهُمَّ صَلِّ عَلَىٰ مُحَمَّدٍ وَآلِ مُحَمَّدٍ (۳ مرتبه)\nد: اللّٰهُمَّ اغْفِرْ لِلْمُؤْمِنِينَ وَالْمُؤْمِنَاتِ (۳ مرتبه)\nهـ: أَسْتَغْفِرُ اللّٰهَ وَأَتُوبُ إِلَيْهِ (۴۰۰ مرتبه)'
+        },
+        {
+          num: 17,
+          title: 'تسبیحات جایگزین روزه (روزی ۱۰۰ مرتبه)',
+          desc: 'رسول خدا (صلی‌الله‌علیه‌وآله‌وسلم) فرمودند: هرگاه کسی نتواند در این ماه روزه بگیرد، هر روز صد مرتبه این تسبیحات را بخواند تا ثواب روزه را دریابد:',
+          dua: 'سُبْحَانَ الْإِلٰهِ الْجَلِيلِ، سُبْحَانَ مَنْ لا يَنْبَغِي التَّسْبِيحُ إِلّا لَهُ، سُبْحَانَ الْأَعَزِّ الْأَكْرَمِ، سُبْحَانَ مَنْ لَبِسَ الْعِزَّ وَهُوَ لَهُ أَهْلٌ.'
+        }
+      ];
+
+      const BAND_16_ITEMS = [
+        { key: 'b16_a', label: 'الف. هر یک از سوره‌های حمد، آیةالکرسی، کافرون، توحید، فلق و ناس (۳ مرتبه)', arabic: '', target: 3 },
+        { key: 'b16_b', label: 'ب. تسبیحات و حوقله (۳ مرتبه)', arabic: 'سُبْحَانَ اللّٰهِ وَالْحَمْدُ لِلّٰهِ وَلا إِلٰهَ إِلّا اللّٰهُ وَاللّٰهُ أَكْبَرُ وَلا حَوْلَ وَلا قُوَّةَ إِلّا بِاللّٰهِ الْعَلِيِّ الْعَظِيمِ', target: 3 },
+        { key: 'b16_c', label: 'ج. صلوات (۳ مرتبه)', arabic: 'اللّٰهُمَّ صَلِّ عَلَىٰ مُحَمَّدٍ وَآلِ مُحَمَّدٍ', target: 3 },
+        { key: 'b16_d', label: 'د. استغفار برای مؤمنین (۳ مرتبه)', arabic: 'اللّٰهُمَّ اغْفِرْ لِلْمُؤْمِنِينَ وَالْمُؤْمِنَاتِ', target: 3 },
+        { key: 'b16_e', label: 'هـ. استغفار (۴۰۰ مرتبه)', arabic: 'أَسْتَغْفِرُ اللّٰهَ وَأَتُوبُ إِلَيْهِ', target: 400 }
+      ];
+
+      const LIGHT_PRESET_IDS = ['a1', 'a2', 'a3', 'a6', 'a8', 'a14'];
+
+      // ============================================================
+      // 2. PERSISTENT STATE
+      // ============================================================
+
+      const STORAGE_KEY = 'rajab_1448_planner_state_v2';
+
+      function defaultState() {
+        return {
+          onboardingCompleted: false,
+          selectedDay: 1,
+          activeView: 'daily',
+          dailyFilter: 'all',
+          gridRange: 'all',
+          uiFont: 'vazirmatn',
+          uiFontOffset: 0,
+          tawhidMode: 1000,
+          coreActionIds: LIGHT_PRESET_IDS.slice(), // daily actions chosen by user (excluding a13 fasting which has its own day-by-day plan)
+          fastingMode: 'later', // 'select' | 'later'
+          plannedFastDays: [],  // array of day numbers 1..30
+          theme: 'light',
+          arabicFontRem: 1.38,
+          optionalActsOpen: false,
+          band16Open: false,
+          checks: {},
+          counts: {},
+          notes: {}
+        };
+      }
+
+      let state = loadState();
+
+      function loadState() {
+        try {
+          const raw = localStorage.getItem(STORAGE_KEY) || localStorage.getItem('rajab_1448_planner_state_v1');
+          if (!raw) return defaultState();
+          const parsed = JSON.parse(raw);
+          const merged = Object.assign(defaultState(), parsed);
+          if (!Array.isArray(merged.coreActionIds) || merged.coreActionIds.length === 0) {
+            merged.coreActionIds = LIGHT_PRESET_IDS.slice();
+          }
+          if (!Array.isArray(merged.plannedFastDays)) merged.plannedFastDays = [];
+          return merged;
+        } catch (e) {
+          return defaultState();
+        }
+      }
+
+      function saveState() {
+        try {
+          localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+        } catch (e) {}
+      }
+
+      function getDayChecks(day) {
+        if (!state.checks[day]) state.checks[day] = {};
+        return state.checks[day];
+      }
+
+      function getDayCounts(day) {
+        if (!state.counts[day]) state.counts[day] = {};
+        return state.counts[day];
+      }
+
+      function getActionStatus(day, action) {
+        const c = getDayChecks(day);
+        const dayObj = DAYS[day - 1];
+        if (action.type === 'dual_morning_evening') {
+          const am = !!c[action.id + '_am'];
+          const pm = !!c[action.id + '_pm'];
+          if (am && pm) return 'done';
+          if (am || pm) return 'partial';
+          return 'none';
+        }
+        if (action.type === 'fasting') {
+          return (c.a13_fast || c.a13_alt) ? 'done' : 'none';
+        }
+        if (action.type === 'sadaqah_friday') {
+          if (dayObj.isFriday) {
+            const s = !!c.a14;
+            const f = !!c.a15_fri;
+            if (s && f) return 'done';
+            if (s || f) return 'partial';
+            return 'none';
+          }
+          return c.a14 ? 'done' : 'none';
+        }
+        return c[action.id] ? 'done' : 'none';
+      }
+
+      // Which actions are CORE on a given day?
+      function getCoreActionsForDay(day) {
+        const set = new Set(state.coreActionIds);
+        if (state.fastingMode === 'select' && state.plannedFastDays.includes(day)) {
+          set.add('a13');
+        }
+        return ACTIONS.filter(a => set.has(a.id));
+      }
+
+      function getOptionalActionsForDay(day) {
+        const coreIds = new Set(getCoreActionsForDay(day).map(a => a.id));
+        return ACTIONS.filter(a => !coreIds.has(a.id));
+      }
+
+      function countCoreCompleted(day) {
+        const core = getCoreActionsForDay(day);
+        let done = 0;
+        for (const a of core) {
+          if (getActionStatus(day, a) === 'done') done++;
+        }
+        return { done, total: core.length };
+      }
+
+      function hasAnyActivity(day) {
+        for (const a of ACTIONS) {
+          if (getActionStatus(day, a) !== 'none') return true;
+        }
+        return false;
+      }
+
+      // ============================================================
+      // 3. UI HELPERS
+      // ============================================================
+
+      let toastTimer = null;
+      function showToast(msg) {
+        const el = document.getElementById('toast');
+        el.textContent = msg;
+        el.classList.add('show');
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => el.classList.remove('show'), 2600);
+      }
+
+      function applyTheme() {
+        document.documentElement.classList.toggle('dark', state.theme === 'dark');
+        document.getElementById('themeIcon').textContent = state.theme === 'dark' ? '☀️' : '🌙';
+      }
+
+      function applyUiFont() {
+        const found = UI_FONTS.find(f => f.id === state.uiFont) || UI_FONTS[0];
+        const offset = Number(state.uiFontOffset) || 0;
+        const rootPx = Math.min(26, Math.max(13, found.basePx + offset));
+        document.documentElement.setAttribute('data-ui-font', found.id);
+        document.documentElement.style.setProperty('--ui-font', found.stack);
+        document.documentElement.style.setProperty('--ui-root-size', rootPx + 'px');
+        const lbl = document.getElementById('uiFontScaleLabel');
+        if (lbl) {
+          lbl.textContent = offset === 0 ? 'پیش‌فرض' : (offset > 0 ? '+' + toFa(offset) : toFa(offset));
+        }
+      }
+
+      function applyArabicFont() {
+        const px = Math.round(state.arabicFontRem * 16);
+        document.documentElement.style.setProperty('--arabic-size', px + 'px');
+      }
+
+      function openModal(id) {
+        document.getElementById(id).classList.add('open');
+      }
+
+      function closeModal(id) {
+        document.getElementById(id).classList.remove('open');
+      }
+
+      // ============================================================
+      // 4. HEADER PERSONALIZED PROGRESS
+      // ============================================================
+
+      function renderHeaderProgress() {
+        let totalPlanned = 0;
+        let totalDone = 0;
+        let actualFastDays = 0;
+
+        for (const d of DAYS) {
+          const core = getCoreActionsForDay(d.day);
+          totalPlanned += core.length;
+          for (const a of core) {
+            if (getActionStatus(d.day, a) === 'done') totalDone++;
+          }
+          if (getDayChecks(d.day).a13_fast) actualFastDays++;
+        }
+
+        const pct = totalPlanned > 0 ? Math.round((totalDone / totalPlanned) * 100) : 0;
+        document.getElementById('statMonthPct').textContent = toFa(pct) + '٪';
+        document.getElementById('statPlanCounts').textContent = `${toFa(totalDone)} از ${toFa(totalPlanned)} عمل برنامه‌ریزی‌شده`;
+        document.getElementById('monthProgressFill').style.width = pct + '%';
+
+        const dailyCoreCount = state.coreActionIds.length;
+        const tawhidLbl = state.tawhidMode === 10000 ? '۱۰٬۰۰۰' : '۱٬۰۰۰';
+        const tawhidPart = state.coreActionIds.includes('a1') ? ` • توحید ${tawhidLbl}تایی` : '';
+        document.getElementById('statPlanSummary').textContent = `برنامه روزانه: ${toFa(dailyCoreCount)} عمل اصلی${tawhidPart}`;
+
+        if (state.fastingMode === 'select' && state.plannedFastDays.length > 0) {
+          document.getElementById('statFastingSummary').textContent = `روزه: ${toFa(actualFastDays)} از ${toFa(state.plannedFastDays.length)} روز برنامه‌ریزی‌شده`;
+        } else if (actualFastDays > 0) {
+          document.getElementById('statFastingSummary').textContent = `روزه‌داری ثبت‌شده: ${toFa(actualFastDays)} روز`;
+        } else {
+          document.getElementById('statFastingSummary').textContent = 'روزه‌داری: تصمیم‌گیری در طول ماه';
+        }
+      }
+
+      // ============================================================
+      // 5. DAILY HADITH & DAY STRIP
+      // ============================================================
+
+      let hadithManualOffset = 0;
+
+      function getCurrentHadithIndex() {
+        const base = (state.selectedDay - 1) % HADITH_DAEE_SEGMENTS.length;
+        return (base + hadithManualOffset + HADITH_DAEE_SEGMENTS.length * 100) % HADITH_DAEE_SEGMENTS.length;
+      }
+
+      function renderDailyHadith() {
+        const idx = getCurrentHadithIndex();
+        const seg = HADITH_DAEE_SEGMENTS[idx];
+        document.getElementById('dailyHadithStepBadge').textContent = `فراز ${toFa(idx + 1)} از ${toFa(HADITH_DAEE_SEGMENTS.length)}`;
+        document.getElementById('dailyHadithArabic').textContent = seg.ar;
+        document.getElementById('dailyHadithFa').textContent = seg.fa;
+      }
+
+      function renderFullHadithSegments(containerId, highlightCurrent) {
+        const activeIdx = getCurrentHadithIndex();
+        const el = document.getElementById(containerId);
+        if (!el) return;
+        el.innerHTML = HADITH_DAEE_SEGMENTS.map((seg, idx) => `
+          <div class="hadith-seg-item ${highlightCurrent && idx === activeIdx ? 'active-seg' : ''}">
+            <div class="arabic-text" style="color:var(--primary);font-weight:700;margin-bottom:6px;">${seg.ar}</div>
+            <div style="font-size:0.89rem;line-height:1.9;color:var(--text);">${seg.fa}</div>
+          </div>
+        `).join('');
+      }
+
+      function openFullHadithModal() {
+        renderFullHadithSegments('hadithModalSegments', true);
+        openModal('hadithModal');
+      }
+
+      function renderDayStrip() {
+        const d = DAYS[state.selectedDay - 1];
+        document.getElementById('selectedDayTitle').textContent = `${d.weekday}، ${toFa(d.day)} رجب ۱۴۴۸`;
+        document.getElementById('selectedDayShamsi').textContent = d.shamsi;
+        document.getElementById('btnPrevDay').disabled = state.selectedDay <= 1;
+        document.getElementById('btnNextDay').disabled = state.selectedDay >= 30;
+
+        const badgesSlot = document.getElementById('selectedDayBadges');
+        let badgesHtml = '';
+        if (state.fastingMode === 'select' && state.plannedFastDays.includes(d.day)) {
+          badgesHtml += `<span class="badge-chip badge-success">🌙 روز روزه‌داری من</span>`;
+        }
+        if (d.isFriday) {
+          badgesHtml += `<span class="badge-chip badge-gold">🕌 روز جمعه</span>`;
+        }
+        if (d.isTriplet) {
+          badgesHtml += `<span class="badge-chip badge-primary">★ روزه متصل</span>`;
+        }
+        badgesSlot.innerHTML = badgesHtml;
+
+        const occSlot = document.getElementById('occasionBannerSlot');
+        occSlot.innerHTML = d.occasion
+          ? `<div class="occasion-banner"><span>🌙</span><span>مناسبت امروز: ${d.occasion}</span></div>`
+          : '';
+
+        const pillsWrap = document.getElementById('dayPillsContainer');
+        pillsWrap.innerHTML = DAYS.map(item => {
+          const coreStat = countCoreCompleted(item.day);
+          const anyAct = hasAnyActivity(item.day);
+          const isPlannedFast = state.fastingMode === 'select' && state.plannedFastDays.includes(item.day);
+          const cls = [
+            'day-pill',
+            item.day === state.selectedDay ? 'selected' : '',
+            item.isFriday ? 'friday' : '',
+            isPlannedFast ? 'planned-fast' : ''
+          ].filter(Boolean).join(' ');
+
+          let dotHtml = '';
+          if (coreStat.total > 0 && coreStat.done === coreStat.total) {
+            dotHtml += `<span class="dp-dot done" title="برنامه اصلی کامل شد"></span>`;
+          } else if (anyAct) {
+            dotHtml += `<span class="dp-dot partial" title="در حال انجام"></span>`;
+          }
+          if (item.occasion) {
+            dotHtml += `<span class="dp-dot occasion" title="${item.occasion}"></span>`;
+          }
+
+          return `
+            <button type="button" class="${cls}" data-select-day="${item.day}">
+              ${item.isTriplet ? '<span class="dp-star" title="روزه متصل سه‌روزه">★</span>' : ''}
+              <span class="dp-weekday">${item.weekday}</span>
+              <span class="dp-num">${toFa(item.day)}</span>
+              <span class="dp-shamsi">${item.shamsi}</span>
+              <span class="dp-dots">${dotHtml}</span>
+            </button>
+          `;
+        }).join('');
+
+        const selEl = pillsWrap.querySelector('.day-pill.selected');
+        if (selEl) {
+          selEl.scrollIntoView({ behavior: 'smooth', inline: 'center', block: 'nearest' });
+        }
+      }
+
+      // ============================================================
+      // 6. ACTION CARD BUILDER & DAILY VIEW RENDER
+      // ============================================================
+
+      function buildActionCardHtml(action, dayObj, checks, counts, isCore) {
+        const status = getActionStatus(dayObj.day, action);
+        const isDone = status === 'done';
+        const target = action.getTarget ? action.getTarget(dayObj, state.tawhidMode) : null;
+        const currentCount = counts[action.id] || 0;
+
+        let subtitle = '';
+        if (action.id === 'a1') {
+          subtitle = `${toFa(target)} مرتبه (${dayObj.isFriday ? 'ویژه‌ی روز جمعه' : 'ظرفیت ' + (state.tawhidMode === 10000 ? '۱۰٬۰۰۰' : '۱٬۰۰۰') + 'تایی'})`;
+        } else if (action.id === 'a2' || action.id === 'a5') {
+          subtitle = `${toFa(target)} مرتبه${dayObj.day === 30 ? ' (روز آخر ماه)' : ''}`;
+        } else if (action.id === 'a3') {
+          subtitle = '۷۰ مرتبه صبح + ۷۰ مرتبه شب + «اللهم اغفر لی و تب علیّ»';
+        } else if (action.id === 'a4') {
+          subtitle = `${toFa(target)} مرتبه${dayObj.day === 30 ? ' (روز آخر — ختم به صدقه)' : ''}`;
+        } else if (action.id === 'a6') {
+          subtitle = '۲ رکعت نماز شبانه + دعای پس از سلام';
+        } else if (action.id === 'a7') {
+          subtitle = '۱٬۰۰۰ مرتبه در شب («لا إله إلا الله»)';
+        } else if (action.id === 'a13') {
+          subtitle = dayObj.isTriplet
+            ? '★ جزئی از روزه متصل پنجشنبه تا شنبه (ثواب ۹۰۰ سال عبادت)'
+            : 'روزه‌داری یا ۱۰۰ مرتبه تسبیحات جایگزین (بند ۱۷)';
+        } else if (action.id === 'a14') {
+          subtitle = dayObj.isFriday
+            ? 'صدقه + نماز ۴ رکعتی هر جمعه بین ظهر و عصر (بند ۱۵)'
+            : 'صدقه در راه رضای خداوند (حدیث امیرالمؤمنین ع)';
+        } else {
+          subtitle = 'قرائت کامل دعای روزانه ماه رجب';
+        }
+
+        const showTopCheck = (action.type === 'counted' || action.type === 'simple' || (action.type === 'sadaqah_friday' && !dayObj.isFriday));
+        const topCheckHtml = showTopCheck
+          ? `<button type="button" class="check-btn ${isDone ? 'checked' : ''}" data-toggle-simple="${action.id}" aria-label="ثبت ${action.title}">✓</button>`
+          : '';
+
+        let subControlsHtml = '';
+        if (action.type === 'dual_morning_evening') {
+          const am = !!checks.a3_am;
+          const pm = !!checks.a3_pm;
+          subControlsHtml = `
+            <div class="dual-checks">
+              <button type="button" class="mini-check-btn ${am ? 'checked' : ''}" data-toggle-key="a3_am">
+                <span>${am ? '✓' : '○'}</span><span>نوبت صبح (۷۰)</span>
+              </button>
+              <button type="button" class="mini-check-btn ${pm ? 'checked' : ''}" data-toggle-key="a3_pm">
+                <span>${pm ? '✓' : '○'}</span><span>نوبت شب (۷۰)</span>
+              </button>
+            </div>
+          `;
+        } else if (action.type === 'fasting') {
+          const fasted = !!checks.a13_fast;
+          const altDone = !!checks.a13_alt;
+          subControlsHtml = `
+            <div class="dual-checks">
+              <button type="button" class="mini-check-btn ${fasted ? 'checked' : ''}" data-toggle-key="a13_fast">
+                <span>${fasted ? '✓' : '○'}</span><span>روزه گرفتم</span>
+              </button>
+              <button type="button" class="mini-check-btn ${altDone ? 'checked' : ''}" data-toggle-key="a13_alt">
+                <span>${altDone ? '✓' : '○'}</span><span>تسبیحات جایگزین (۱۰۰)</span>
+              </button>
+            </div>
+          `;
+        } else if (action.type === 'sadaqah_friday' && dayObj.isFriday) {
+          const s = !!checks.a14;
+          const f = !!checks.a15_fri;
+          subControlsHtml = `
+            <div class="dual-checks">
+              <button type="button" class="mini-check-btn ${s ? 'checked' : ''}" data-toggle-key="a14">
+                <span>${s ? '✓' : '○'}</span><span>صدقه</span>
+              </button>
+              <button type="button" class="mini-check-btn ${f ? 'checked' : ''}" data-toggle-key="a15_fri">
+                <span>${f ? '✓' : '○'}</span><span>نماز جمعه (۴ رکعت)</span>
+              </button>
+            </div>
+          `;
+        }
+
+        const footerLeft = `
+          <button type="button" class="card-btn card-btn-outline" data-open-dua="${action.id}">
+            <span>📖</span><span>${action.dua ? 'متن دعا و توضیح' : 'توضیح و روایت'}</span>
+          </button>
+        `;
+
+        let footerRight = '';
+        if (action.getTarget) {
+          const lblCount = currentCount > 0 ? ` (${toFa(currentCount)}/${toFa(target)})` : ` (${toFa(target)})`;
+          footerRight = `
+            <button type="button" class="card-btn card-btn-tasbih" data-open-tasbih="${action.id}">
+              <span>📿</span><span>ذکرشمار${lblCount}</span>
+            </button>
+          `;
+        }
+
+        return `
+          <article class="action-card ${isCore ? 'core-highlight' : ''} ${isDone ? 'completed' : ''}">
+            <div class="action-card-top">
+              <div class="action-info">
+                <div class="action-num">${toFa(action.num)}</div>
+                <div class="action-title-wrap">
+                  <div class="action-title">
+                    <span>${action.title}</span>
+                    ${target && action.type === 'counted' ? `<span class="count-tag">${toFa(target)} بار</span>` : ''}
+                  </div>
+                  <div class="action-subtitle">${subtitle}</div>
+                </div>
+              </div>
+              ${topCheckHtml}
+            </div>
+            ${subControlsHtml}
+            <div class="action-footer">
+              ${footerLeft}
+              ${footerRight}
+            </div>
+          </article>
+        `;
+      }
+
+      function renderDailyActions() {
+        const day = state.selectedDay;
+        const dayObj = DAYS[day - 1];
+        const checks = getDayChecks(day);
+        const counts = getDayCounts(day);
+
+        const coreActs = getCoreActionsForDay(day);
+        const optActs = getOptionalActionsForDay(day);
+
+        const coreStat = countCoreCompleted(day);
+        const remaining = coreStat.total - coreStat.done;
+        const remChip = document.getElementById('dailyRemainingChip');
+        if (coreStat.total === 0) {
+          remChip.textContent = 'برنامه‌ای انتخاب نشده';
+          remChip.className = 'badge-chip badge-gold';
+        } else if (remaining === 0) {
+          remChip.textContent = 'همه اعمال اصلی امروز کامل شد! 🎉';
+          remChip.className = 'badge-chip badge-success';
+        } else {
+          remChip.textContent = `${toFa(remaining)} از ${toFa(coreStat.total)} باقی‌مانده`;
+          remChip.className = 'badge-chip badge-primary';
+        }
+
+        const filteredCore = coreActs.filter(a => {
+          const st = getActionStatus(day, a);
+          if (state.dailyFilter === 'done') return st === 'done';
+          if (state.dailyFilter === 'todo') return st !== 'done';
+          return true;
+        });
+
+        const coreGrid = document.getElementById('coreActionsGrid');
+        if (filteredCore.length === 0) {
+          coreGrid.innerHTML = `
+            <div style="grid-column:1/-1;text-align:center;padding:26px;background:var(--bg-elevated);border-radius:var(--radius-md);border:1px solid var(--border);color:var(--text-muted);font-size:0.86rem;">
+              موردی در این فیلتر وجود ندارد.
+            </div>
+          `;
+        } else {
+          coreGrid.innerHTML = filteredCore.map(a => buildActionCardHtml(a, dayObj, checks, counts, true)).join('');
+        }
+
+        // Optional Acts Section
+        const optSection = document.getElementById('optionalActsSection');
+        if (optActs.length === 0) {
+          optSection.style.display = 'none';
+        } else {
+          optSection.style.display = 'block';
+          const optDone = optActs.filter(a => getActionStatus(day, a) === 'done').length;
+          document.getElementById('optionalActsBadge').textContent = optDone > 0
+            ? `${toFa(optDone)} انجام‌شده از ${toFa(optActs.length)} مورد`
+            : `${toFa(optActs.length)} مورد`;
+          document.getElementById('optionalActsBody').style.display = state.optionalActsOpen ? 'block' : 'none';
+          document.getElementById('optionalActsChevron').textContent = state.optionalActsOpen ? '▼' : '◀';
+          document.getElementById('optionalActionsGrid').innerHTML = optActs.map(a => buildActionCardHtml(a, dayObj, checks, counts, false)).join('');
+        }
+      }
+
+      function renderBand16AndNote() {
+        const day = state.selectedDay;
+        const checks = getDayChecks(day);
+        const body = document.getElementById('band16Body');
+        const chevron = document.getElementById('band16Chevron');
+
+        let doneTotal = 0;
+        BAND_16_ITEMS.forEach(item => {
+          if (checks[item.key + '_am']) doneTotal++;
+          if (checks[item.key + '_pm']) doneTotal++;
+        });
+        document.getElementById('band16Badge').textContent = `${toFa(doneTotal)} / ۱۰`;
+
+        body.style.display = state.band16Open ? 'flex' : 'none';
+        chevron.textContent = state.band16Open ? '▼' : '◀';
+
+        body.innerHTML = BAND_16_ITEMS.map(item => {
+          const am = !!checks[item.key + '_am'];
+          const pm = !!checks[item.key + '_pm'];
+          return `
+            <div class="me-row">
+              <div class="me-text">
+                <div style="font-weight:700;">${item.label}</div>
+                ${item.arabic ? `<div class="arabic-text" style="font-size:1.1rem;line-height:1.9;margin-top:4px;color:var(--primary);">${item.arabic}</div>` : ''}
+              </div>
+              <div class="me-checks">
+                ${item.target === 400 ? `<button type="button" class="card-btn card-btn-tasbih" data-open-tasbih-b16="${item.key}">📿 ۴۰۰</button>` : ''}
+                <button type="button" class="mini-check-btn ${am ? 'checked' : ''}" style="min-width:72px;" data-toggle-key="${item.key}_am">
+                  <span>${am ? '✓' : '○'}</span><span>صبح</span>
+                </button>
+                <button type="button" class="mini-check-btn ${pm ? 'checked' : ''}" style="min-width:72px;" data-toggle-key="${item.key}_pm">
+                  <span>${pm ? '✓' : '○'}</span><span>شام</span>
+                </button>
+              </div>
+            </div>
+          `;
+        }).join('');
+
+        document.getElementById('dailyNoteInput').value = state.notes[day] || '';
+      }
+
+      // ============================================================
+      // 7. FULL MONTH TABLE & LIBRARY
+      // ============================================================
+
+      function renderMonthTable() {
+        const table = document.getElementById('monthTable');
+        const visibleDays = DAYS.filter(d => {
+          if (state.gridRange === 'first') return d.day <= 15;
+          if (state.gridRange === 'second') return d.day >= 16;
+          return true;
+        });
+
+        const coreSet = new Set(state.coreActionIds);
+        const thead = `
+          <thead>
+            <tr>
+              <th class="sticky-col">روزهای ماه رجب</th>
+              ${ACTIONS.map(a => `
+                <th class="${coreSet.has(a.id) ? 'core-col' : ''}">
+                  <div class="th-num">${toFa(a.num)}</div>
+                  <span class="th-name">${a.shortTitle}</span>
+                </th>
+              `).join('')}
+            </tr>
+          </thead>
+        `;
+
+        const tbodyRows = visibleDays.map(d => {
+          const rowCls = d.isFriday ? 'friday-row' : '';
+          const cells = ACTIONS.map(a => {
+            const status = getActionStatus(d.day, a);
+            const isPlannedFastCell = (a.id === 'a13' && state.fastingMode === 'select' && state.plannedFastDays.includes(d.day));
+            let label = '';
+            if (a.type === 'counted') {
+              label = toFa(a.getTarget(d, state.tawhidMode));
+            } else if (a.type === 'dual_morning_evening') {
+              label = '۷۰×۲';
+            } else if (a.type === 'sadaqah_friday' && d.isFriday) {
+              label = 'صدقه\nنماز';
+            } else {
+              label = status === 'done' ? '✓' : '';
+            }
+            const star = (a.id === 'a13' && d.isTriplet) ? '<span class="cell-star">★</span>' : '';
+            const btnCls = [
+              'grid-cell-btn',
+              status === 'done' ? 'done' : '',
+              status === 'partial' ? 'partial' : '',
+              (isPlannedFastCell && status !== 'done') ? 'planned-ring' : ''
+            ].filter(Boolean).join(' ');
+
+            return `
+              <td>
+                <button type="button" class="${btnCls}" data-grid-toggle="${d.day}:${a.id}" title="${d.weekday} ${toFa(d.day)} رجب — ${a.title}">
+                  ${star}
+                  <span>${status === 'done' ? '✓' : label.replace('\n', '<br>')}</span>
+                </button>
+              </td>
+            `;
+          }).join('');
+
+          const occasionRow = d.occasion
+            ? `<tr class="occasion-row"><td colspan="${ACTIONS.length + 1}">🌙 ${toFa(d.day)} رجب: ${d.occasion}</td></tr>`
+            : '';
+
+          return `
+            <tr class="${rowCls}">
+              <td class="sticky-col">
+                <button type="button" data-jump-day="${d.day}" style="text-align:right;width:100%;display:flex;align-items:center;justify-content:space-between;gap:6px;">
+                  <span>${toFa(d.day)} رجب (${d.weekday})</span>
+                  <small style="color:var(--text-muted);font-weight:500;">${d.shamsi}</small>
+                </button>
+              </td>
+              ${cells}
+            </tr>
+            ${occasionRow}
+          `;
+        }).join('');
+
+        table.innerHTML = thead + `<tbody>${tbodyRows}</tbody>`;
+      }
+
+      function renderLibrary() {
+        renderFullHadithSegments('libraryHadithSegments', false);
+        document.getElementById('libraryFastingHadithText').textContent = FASTING_HADITH;
+
+        const query = (document.getElementById('librarySearch').value || '').trim();
+        const allItems = [
+          ...ACTIONS.map(a => ({
+            num: a.num, title: a.title, desc: a.desc, hadith: a.hadith || '', dua: a.dua || ''
+          })),
+          ...EXTRA_ITEMS_FOR_LIBRARY
+        ];
+
+        document.getElementById('libraryJumpChips').innerHTML = allItems.map(item => `
+          <button type="button" class="jump-chip" data-scroll-dua="lib-item-${item.num}">
+            ${toFa(item.num)}. ${item.title}
+          </button>
+        `).join('');
+
+        const filtered = query
+          ? allItems.filter(it => (it.title + ' ' + it.desc + ' ' + it.dua + ' ' + (it.hadith || '')).includes(query))
+          : allItems;
+
+        const listWrap = document.getElementById('libraryList');
+        if (filtered.length === 0) {
+          listWrap.innerHTML = `<div class="dua-lib-card" style="text-align:center;color:var(--text-muted);">موردی با عبارت «${query}» پیدا نشد.</div>`;
+          return;
+        }
+
+        listWrap.innerHTML = filtered.map(item => `
+          <article class="dua-lib-card" id="lib-item-${item.num}">
+            <div class="dua-lib-header">
+              <div class="dua-lib-title">
+                <span class="action-num">${toFa(item.num)}</span>
+                <span>${item.title}</span>
+              </div>
+              ${item.dua ? `<button type="button" class="card-btn card-btn-outline" data-copy-lib="${item.num}">📋 کپی متن</button>` : ''}
+            </div>
+            <p style="font-size:0.89rem;white-space:pre-line;line-height:1.9;">${item.desc}</p>
+            ${item.hadith ? `<p style="font-size:0.85rem;color:var(--primary);font-weight:700;margin-top:8px;">✨ ${item.hadith}</p>` : ''}
+            ${item.dua ? `<div class="dua-box"><div class="arabic-text" style="white-space:pre-line;">${item.dua}</div></div>` : ''}
+          </article>
+        `).join('');
+      }
+
+      // ============================================================
+      // 8. ONBOARDING WIZARD LOGIC
+      // ============================================================
+
+      let obStep = 1;
+      const OB_TITLES = [
+        '🌙 خوش آمدید به مراقبه‌ی رجب ۱۴۴۸',
+        '⭐ انتخاب اعمال اصلی روزانه شما',
+        '🗓️ برنامه‌ریزی روزه‌داری ماه رجب',
+        '✨ تأیید و شروع برنامه شخصی شما'
+      ];
+
+      function openOnboarding(startStep) {
+        obStep = startStep || 1;
+        renderOnboarding();
+        openModal('onboardingModal');
+      }
+
+      function renderOnboarding() {
+        document.getElementById('obHeaderTitle').textContent = OB_TITLES[obStep - 1];
+        document.querySelectorAll('[data-ob-dot]').forEach(dot => {
+          const s = Number(dot.dataset.obDot);
+          dot.classList.toggle('active', s === obStep);
+          dot.classList.toggle('done', s < obStep);
+        });
+        document.querySelectorAll('[data-ob-step]').forEach(panel => {
+          panel.classList.toggle('active', Number(panel.dataset.obStep) === obStep);
+        });
+
+        document.getElementById('btnObPrev').style.visibility = obStep === 1 ? 'hidden' : 'visible';
+        document.getElementById('btnObNext').style.display = obStep < 4 ? 'inline-flex' : 'none';
+        document.getElementById('btnObFinish').style.display = obStep === 4 ? 'inline-flex' : 'none';
+
+        // Step 1: UI Font Grid
+        document.getElementById('obFontGrid').innerHTML = UI_FONTS.map(f => {
+          const scale = f.id === 'parastoo' ? '1.22em' : (f.id === 'mirza' ? '1.15em' : '1em');
+          return `
+            <button type="button" class="font-option-card ${state.uiFont === f.id ? 'selected' : ''}" data-pick-font="${f.id}" style="font-family:${f.stack};line-height:1.45;">
+              <div style="font-size:${scale};font-weight:700;">${f.name}</div>
+              <div style="font-size:0.76rem;color:var(--text-muted);margin-top:2px;">${f.sample}</div>
+            </button>
+          `;
+        }).join('');
+
+        // Step 2: Core Commitments & Tawhid
+        document.querySelectorAll('[data-ob-tawhid]').forEach(btn => {
+          btn.classList.toggle('active', Number(btn.dataset.obTawhid) === state.tawhidMode);
+        });
+
+        const dailyCandidates = ACTIONS.filter(a => a.id !== 'a13'); // fasting has dedicated Step 3
+        document.getElementById('obCommitGrid').innerHTML = dailyCandidates.map(a => {
+          const selected = state.coreActionIds.includes(a.id);
+          return `
+            <button type="button" class="ob-commit-item ${selected ? 'selected' : ''}" data-toggle-core="${a.id}">
+              <span class="ob-check-box">✓</span>
+              <div style="min-width:0;flex:1;">
+                <div style="font-size:0.84rem;font-weight:700;">${toFa(a.num)}. ${a.title}</div>
+              </div>
+            </button>
+          `;
+        }).join('');
+
+        // Step 3: Fasting Hadith, Milestones & Mini Calendar
+        document.getElementById('obFastingHadithBox').textContent = FASTING_HADITH;
+        const fastCount = state.fastingMode === 'select' ? state.plannedFastDays.length : 0;
+        const milestones = [
+          { n: 1, label: '۱ روز: وجوب بهشت' },
+          { n: 2, label: '۲ روز: بخشش گذشته' },
+          { n: 3, label: '۳ روز: شفاعت آشنایان' },
+          { n: 7, label: '۷ روز: بسته شدن ابواب جهنم' },
+          { n: 8, label: '۸ روز: گشایش ۸ در بهشت' }
+        ];
+        document.getElementById('obFastingMilestones').innerHTML = milestones.map(m => `
+          <span class="fm-pill ${fastCount >= m.n ? 'reached' : ''}">${fastCount >= m.n ? '✓ ' : ''}${m.label}</span>
+        `).join('');
+
+        document.getElementById('btnFastModeSelect').classList.toggle('active', state.fastingMode === 'select');
+        document.getElementById('btnFastModeLater').classList.toggle('active', state.fastingMode === 'later');
+        document.getElementById('obFastingCalendarWrap').style.display = state.fastingMode === 'select' ? 'block' : 'none';
+        document.getElementById('obFastingLaterNote').style.display = state.fastingMode === 'later' ? 'block' : 'none';
+
+        const leadingEmpties = Array(6).fill('<div class="mini-cal-empty" aria-hidden="true"></div>').join('');
+        document.getElementById('obFastingCalGrid').innerHTML = leadingEmpties + DAYS.map(d => {
+          const isSel = state.plannedFastDays.includes(d.day);
+          const cls = ['mini-cal-day', isSel ? 'selected' : '', d.isFriday ? 'fri' : ''].filter(Boolean).join(' ');
+          return `
+            <button type="button" class="${cls}" data-pick-fast-day="${d.day}" title="${d.weekday} ${toFa(d.day)} رجب (${d.shamsi})">
+              ${d.isTriplet ? '<span style="position:absolute;top:2px;left:3px;font-size:0.56rem;color:' + (isSel ? '#ffe08a' : 'var(--gold)') + ';">★</span>' : ''}
+              <strong style="font-size:0.86rem;line-height:1.15;">${toFa(d.day)}</strong>
+              <small style="font-size:0.56rem;color:${isSel ? 'rgba(255,255,255,0.85)' : 'var(--text-muted)'};">${d.shamsi.split(' ')[0]}</small>
+            </button>
+          `;
+        }).join('');
+
+        // Step 4: Summary
+        const chosenFont = UI_FONTS.find(f => f.id === state.uiFont) || UI_FONTS[0];
+        const chosenNames = ACTIONS.filter(a => state.coreActionIds.includes(a.id)).map(a => a.shortTitle).join('، ');
+        const fastSummary = state.fastingMode === 'select' && state.plannedFastDays.length > 0
+          ? `${toFa(state.plannedFastDays.length)} روز (${state.plannedFastDays.slice().sort((a,b)=>a-b).map(toFa).join('، ')} رجب)`
+          : 'تصمیم‌گیری در طول ماه';
+
+        document.getElementById('obSummaryBox').innerHTML = `
+          <div><strong>🔤 فونت انتخابی:</strong> ${chosenFont.name}</div>
+          <div><strong>⭐ اعمال اصلی روزانه (${toFa(state.coreActionIds.length)} مورد):</strong> <span style="color:var(--text-muted);">${chosenNames || 'انتخاب نشده'}</span></div>
+          <div><strong>📿 ظرفیت سوره‌ی توحید:</strong> ${state.tawhidMode === 10000 ? '۱۰٬۰۰۰ مرتبه در ماه' : '۱٬۰۰۰ مرتبه در ماه'}</div>
+          <div><strong>🌙 برنامه روزه‌داری:</strong> ${fastSummary}</div>
+        `;
+      }
+
+      // ============================================================
+      // 9. DUA READER & TASBIH MODALS
+      // ============================================================
+
+      let currentModalActionId = null;
+      let currentModalCopyText = '';
+
+      function openDuaModal(actionId) {
+        const action = ACTIONS.find(a => a.id === actionId);
+        if (!action) return;
+        const dayObj = DAYS[state.selectedDay - 1];
+        currentModalActionId = actionId;
+
+        document.getElementById('duaModalTitle').textContent = `${toFa(action.num)}. ${action.title}`;
+        let html = `<p style="font-size:0.89rem;white-space:pre-line;line-height:1.9;">${action.desc}</p>`;
+
+        if (action.hadith) {
+          html += `<div style="margin-top:10px;padding:10px 12px;border-radius:10px;background:var(--primary-soft);color:var(--primary);font-size:0.85rem;font-weight:700;">✨ ${action.hadith}</div>`;
+        }
+        if (action.id === 'a13') {
+          html += `<div class="fasting-hadith-box" style="margin-top:12px;">${FASTING_HADITH}</div>`;
+        }
+        if (action.id === 'a14' && dayObj.isFriday) {
+          html += `<div style="margin-top:12px;padding:12px;border-radius:12px;background:var(--gold-soft);border:1px solid rgba(184,137,46,0.3);font-size:0.86rem;white-space:pre-line;line-height:1.9;">${action.fridayDesc}</div>`;
+        }
+
+        const duaContent = action.dua || action.dhikrShort || '';
+        currentModalCopyText = duaContent || action.desc;
+        if (duaContent) {
+          html += `<div class="dua-box"><div class="arabic-text" style="white-space:pre-line;">${duaContent}</div></div>`;
+        }
+
+        document.getElementById('duaModalBody').innerHTML = html;
+
+        const isDone = getActionStatus(state.selectedDay, action) === 'done';
+        document.getElementById('btnMarkDoneFromModal').textContent = isDone ? '✓ انجام شده (لغو تیک)' : '✓ ثبت به عنوان انجام‌شده';
+        openModal('duaModal');
+      }
+
+      let tasbihCtx = null;
+
+      function openTasbihForAction(actionId) {
+        const action = ACTIONS.find(a => a.id === actionId);
+        if (!action) return;
+        const day = state.selectedDay;
+        const dayObj = DAYS[day - 1];
+        const target = action.getTarget ? action.getTarget(dayObj, state.tawhidMode) : 100;
+
+        tasbihCtx = {
+          day,
+          key: action.id,
+          title: `ذکرشمار: ${action.title}`,
+          dhikr: action.dhikrShort || action.dua || action.title,
+          hint: action.id === 'a3' ? 'پس از ۷۰ بار، دست‌ها را بلند کنید و بگویید: اللّٰهُمَّ اغْفِرْ لِي وَتُبْ عَلَيَّ' : '',
+          target,
+          onComplete: () => {
+            const c = getDayChecks(day);
+            if (action.type === 'dual_morning_evening') {
+              if (!c.a3_am) c.a3_am = true;
+              else c.a3_pm = true;
+            } else if (action.type === 'fasting') {
+              c.a13_alt = true;
+            } else {
+              c[action.id] = true;
+            }
+          }
+        };
+        renderTasbihModal();
+        openModal('tasbihModal');
+      }
+
+      function openTasbihForBand16(itemKey) {
+        const item = BAND_16_ITEMS.find(x => x.key === itemKey);
+        if (!item) return;
+        const day = state.selectedDay;
+        tasbihCtx = {
+          day,
+          key: itemKey,
+          title: `ذکرشمار: ${item.label}`,
+          dhikr: item.arabic,
+          hint: 'اعمال هر صبح و شام (بند ۱۶)',
+          target: item.target,
+          onComplete: () => {
+            const c = getDayChecks(day);
+            if (!c[itemKey + '_am']) c[itemKey + '_am'] = true;
+            else c[itemKey + '_pm'] = true;
+          }
+        };
+        renderTasbihModal();
+        openModal('tasbihModal');
+      }
+
+      function renderTasbihModal() {
+        if (!tasbihCtx) return;
+        const counts = getDayCounts(tasbihCtx.day);
+        const val = counts[tasbihCtx.key] || 0;
+        document.getElementById('tasbihModalTitle').textContent = tasbihCtx.title;
+        document.getElementById('tasbihDhikrText').textContent = tasbihCtx.dhikr;
+        document.getElementById('tasbihHintText').textContent = tasbihCtx.hint;
+        document.getElementById('tasbihCountVal').textContent = toFa(val);
+        document.getElementById('tasbihTargetVal').textContent = `از ${toFa(tasbihCtx.target)}`;
+      }
+
+      function updateTasbih(delta, setExact) {
+        if (!tasbihCtx) return;
+        const counts = getDayCounts(tasbihCtx.day);
+        const prev = counts[tasbihCtx.key] || 0;
+        const next = setExact !== undefined ? setExact : Math.max(0, prev + delta);
+        counts[tasbihCtx.key] = next;
+
+        if (navigator.vibrate && delta > 0) {
+          try { navigator.vibrate(14); } catch (e) {}
+        }
+        if (prev < tasbihCtx.target && next >= tasbihCtx.target) {
+          tasbihCtx.onComplete();
+          showToast('تعداد هدف کامل شد و تیک این عمل ثبت گردید ✨');
+          if (navigator.vibrate) {
+            try { navigator.vibrate([40, 40, 60]); } catch (e) {}
+          }
+        }
+        saveState();
+        renderTasbihModal();
+        renderAll();
+      }
+
+      // ============================================================
+      // 10. CLIPBOARD & BACKUP
+      // ============================================================
+
+      function copyText(text) {
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(text).then(() => showToast('متن کپی شد 📋')).catch(() => fallbackCopy(text));
+        } else {
+          fallbackCopy(text);
+        }
+      }
+
+      function fallbackCopy(text) {
+        const ta = document.createElement('textarea');
+        ta.value = text;
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        try {
+          document.execCommand('copy');
+          showToast('متن کپی شد 📋');
+        } catch (e) {
+          showToast('کپی انجام نشد');
+        }
+        document.body.removeChild(ta);
+      }
+
+      function exportBackup() {
+        const blob = new Blob([JSON.stringify(state, null, 2)], { type: 'application/json' });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement('a');
+        a.href = url;
+        a.download = 'rajab-1448-backup.json';
+        document.body.appendChild(a);
+        a.click();
+        document.body.removeChild(a);
+        URL.revokeObjectURL(url);
+        showToast('فایل پشتیبان دانلود شد 💾');
+      }
+
+      // ============================================================
+      // 11. MASTER RENDER & EVENTS
+      // ============================================================
+
+      function renderAll() {
+        applyTheme();
+        applyUiFont();
+        applyArabicFont();
+        renderHeaderProgress();
+
+        document.querySelectorAll('.nav-tab').forEach(btn => {
+          const active = btn.dataset.view === state.activeView;
+          btn.classList.toggle('active', active);
+          btn.setAttribute('aria-selected', String(active));
+        });
+        document.querySelectorAll('.view-panel').forEach(panel => {
+          panel.classList.toggle('active', panel.id === 'view-' + state.activeView);
+        });
+
+        document.querySelectorAll('.filter-pill[data-filter]').forEach(p => {
+          p.classList.toggle('active', p.dataset.filter === state.dailyFilter);
+        });
+        document.querySelectorAll('.filter-pill[data-grid-range]').forEach(p => {
+          p.classList.toggle('active', p.dataset.gridRange === state.gridRange);
+        });
+
+        if (state.activeView === 'daily') {
+          renderDayStrip();
+          renderDailyHadith();
+          renderDailyActions();
+          renderBand16AndNote();
+        } else if (state.activeView === 'grid') {
+          renderMonthTable();
+        } else if (state.activeView === 'library') {
+          renderLibrary();
+        }
+      }
+
+      // Navigation & Header
+      document.querySelectorAll('.nav-tab').forEach(btn => {
+        btn.addEventListener('click', () => {
+          state.activeView = btn.dataset.view;
+          saveState();
+          renderAll();
+        });
+      });
+
+      document.getElementById('btnThemeToggle').addEventListener('click', () => {
+        state.theme = state.theme === 'dark' ? 'light' : 'dark';
+        saveState();
+        applyTheme();
+      });
+
+      document.getElementById('btnOpenPlanSetup').addEventListener('click', () => openOnboarding(1));
+      document.getElementById('btnHadithQuick').addEventListener('click', openFullHadithModal);
+      document.getElementById('btnOpenFullHadith').addEventListener('click', openFullHadithModal);
+      document.getElementById('btnPrevHadithSeg').addEventListener('click', () => { hadithManualOffset--; renderDailyHadith(); });
+      document.getElementById('btnNextHadithSeg').addEventListener('click', () => { hadithManualOffset++; renderDailyHadith(); });
+      document.getElementById('btnCopyFullHadithModal').addEventListener('click', () => copyText(getFullHadithCopyText()));
+      document.getElementById('btnCopyFullHadithLib').addEventListener('click', () => copyText(getFullHadithCopyText()));
+
+      document.getElementById('btnBackupModal').addEventListener('click', () => {
+        document.getElementById('resetConfirmBox').style.display = 'none';
+        openModal('backupModal');
+      });
+
+      // Day Navigation
+      document.getElementById('btnPrevDay').addEventListener('click', () => {
+        if (state.selectedDay > 1) { state.selectedDay--; hadithManualOffset = 0; saveState(); renderAll(); }
+      });
+      document.getElementById('btnNextDay').addEventListener('click', () => {
+        if (state.selectedDay < 30) { state.selectedDay++; hadithManualOffset = 0; saveState(); renderAll(); }
+      });
+      document.getElementById('dayPillsContainer').addEventListener('click', e => {
+        const btn = e.target.closest('[data-select-day]');
+        if (!btn) return;
+        state.selectedDay = Number(btn.dataset.selectDay);
+        hadithManualOffset = 0;
+        saveState();
+        renderAll();
+      });
+
+      // Filters
+      document.querySelectorAll('.filter-pill[data-filter]').forEach(btn => {
+        btn.addEventListener('click', () => { state.dailyFilter = btn.dataset.filter; saveState(); renderAll(); });
+      });
+      document.querySelectorAll('.filter-pill[data-grid-range]').forEach(btn => {
+        btn.addEventListener('click', () => { state.gridRange = btn.dataset.gridRange; saveState(); renderAll(); });
+      });
+
+      // Daily Cards Delegation (both Core and Optional grids)
+      function handleActionGridClick(e) {
+        const simpleBtn = e.target.closest('[data-toggle-simple]');
+        if (simpleBtn) {
+          const c = getDayChecks(state.selectedDay);
+          c[simpleBtn.dataset.toggleSimple] = !c[simpleBtn.dataset.toggleSimple];
+          saveState();
+          renderAll();
+          return;
+        }
+        const keyBtn = e.target.closest('[data-toggle-key]');
+        if (keyBtn) {
+          const c = getDayChecks(state.selectedDay);
+          c[keyBtn.dataset.toggleKey] = !c[keyBtn.dataset.toggleKey];
+          saveState();
+          renderAll();
+          return;
+        }
+        const duaBtn = e.target.closest('[data-open-dua]');
+        if (duaBtn) { openDuaModal(duaBtn.dataset.openDua); return; }
+        const tasbihBtn = e.target.closest('[data-open-tasbih]');
+        if (tasbihBtn) { openTasbihForAction(tasbihBtn.dataset.openTasbih); }
+      }
+      document.getElementById('coreActionsGrid').addEventListener('click', handleActionGridClick);
+      document.getElementById('optionalActionsGrid').addEventListener('click', handleActionGridClick);
+
+      // Collapsibles
+      document.getElementById('toggleOptionalActs').addEventListener('click', () => {
+        state.optionalActsOpen = !state.optionalActsOpen;
+        saveState();
+        renderDailyActions();
+      });
+      document.getElementById('toggleBand16').addEventListener('click', () => {
+        state.band16Open = !state.band16Open;
+        saveState();
+        renderBand16AndNote();
+      });
+      document.getElementById('band16Body').addEventListener('click', e => {
+        const keyBtn = e.target.closest('[data-toggle-key]');
+        if (keyBtn) {
+          const c = getDayChecks(state.selectedDay);
+          c[keyBtn.dataset.toggleKey] = !c[keyBtn.dataset.toggleKey];
+          saveState();
+          renderBand16AndNote();
+          return;
+        }
+        const tBtn = e.target.closest('[data-open-tasbih-b16]');
+        if (tBtn) openTasbihForBand16(tBtn.dataset.openTasbihB16);
+      });
+
+      document.getElementById('dailyNoteInput').addEventListener('input', e => {
+        state.notes[state.selectedDay] = e.target.value;
+        saveState();
+      });
+
+      // Full Month Grid
+      document.getElementById('monthTable').addEventListener('click', e => {
+        const jumpBtn = e.target.closest('[data-jump-day]');
+        if (jumpBtn) {
+          state.selectedDay = Number(jumpBtn.dataset.jumpDay);
+          state.activeView = 'daily';
+          hadithManualOffset = 0;
+          saveState();
+          renderAll();
+          return;
+        }
+        const cellBtn = e.target.closest('[data-grid-toggle]');
+        if (!cellBtn) return;
+        const [dayStr, actionId] = cellBtn.dataset.gridToggle.split(':');
+        const day = Number(dayStr);
+        const dayObj = DAYS[day - 1];
+        const action = ACTIONS.find(a => a.id === actionId);
+        const c = getDayChecks(day);
+
+        if (action.type === 'dual_morning_evening') {
+          if (c.a3_am && c.a3_pm) { c.a3_am = false; c.a3_pm = false; }
+          else if (!c.a3_am) { c.a3_am = true; }
+          else { c.a3_pm = true; }
+        } else if (action.type === 'fasting') {
+          c.a13_fast = !c.a13_fast;
+        } else if (action.type === 'sadaqah_friday' && dayObj.isFriday) {
+          if (c.a14 && c.a15_fri) { c.a14 = false; c.a15_fri = false; }
+          else if (!c.a14) { c.a14 = true; }
+          else { c.a15_fri = true; }
+        } else {
+          c[actionId] = !c[actionId];
+        }
+        saveState();
+        renderAll();
+      });
+
+      // Library Controls
+      document.getElementById('librarySearch').addEventListener('input', renderLibrary);
+
+      function adjustFont(delta, reset) {
+        state.arabicFontRem = reset ? 1.38 : Math.min(2.1, Math.max(1.05, state.arabicFontRem + delta));
+        saveState();
+        applyArabicFont();
+      }
+      document.getElementById('btnFontMinus').addEventListener('click', () => adjustFont(-0.12));
+      document.getElementById('btnFontPlus').addEventListener('click', () => adjustFont(0.12));
+      document.getElementById('btnFontReset').addEventListener('click', () => adjustFont(0, true));
+      document.getElementById('modalFontMinus').addEventListener('click', () => adjustFont(-0.12));
+      document.getElementById('modalFontPlus').addEventListener('click', () => adjustFont(0.12));
+      document.getElementById('hadithFontMinus').addEventListener('click', () => adjustFont(-0.12));
+      document.getElementById('hadithFontPlus').addEventListener('click', () => adjustFont(0.12));
+
+      document.getElementById('libraryJumpChips').addEventListener('click', e => {
+        const chip = e.target.closest('[data-scroll-dua]');
+        if (!chip) return;
+        const target = document.getElementById(chip.dataset.scrollDua);
+        if (target) target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      });
+
+      document.getElementById('libraryList').addEventListener('click', e => {
+        const copyBtn = e.target.closest('[data-copy-lib]');
+        if (!copyBtn) return;
+        const num = Number(copyBtn.dataset.copyLib);
+        const found = ACTIONS.find(a => a.num === num) || EXTRA_ITEMS_FOR_LIBRARY.find(x => x.num === num);
+        if (found && found.dua) copyText(found.dua);
+      });
+
+      // Onboarding Events
+      document.getElementById('obFontGrid').addEventListener('click', e => {
+        const btn = e.target.closest('[data-pick-font]');
+        if (!btn) return;
+        state.uiFont = btn.dataset.pickFont;
+        saveState();
+        applyUiFont();
+        renderOnboarding();
+      });
+
+      function adjustUiFontSize(delta, reset) {
+        state.uiFontOffset = reset ? 0 : Math.min(5, Math.max(-3, (Number(state.uiFontOffset) || 0) + delta));
+        saveState();
+        applyUiFont();
+      }
+      document.getElementById('btnUiFontMinus').addEventListener('click', () => adjustUiFontSize(-1));
+      document.getElementById('btnUiFontPlus').addEventListener('click', () => adjustUiFontSize(1));
+      document.getElementById('btnUiFontReset').addEventListener('click', () => adjustUiFontSize(0, true));
+
+      document.querySelectorAll('[data-ob-tawhid]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          state.tawhidMode = Number(btn.dataset.obTawhid);
+          saveState();
+          renderOnboarding();
+        });
+      });
+
+      document.getElementById('btnPresetLight').addEventListener('click', () => {
+        state.coreActionIds = LIGHT_PRESET_IDS.slice();
+        saveState();
+        renderOnboarding();
+      });
+      document.getElementById('btnPresetAll').addEventListener('click', () => {
+        state.coreActionIds = ACTIONS.filter(a => a.id !== 'a13').map(a => a.id);
+        saveState();
+        renderOnboarding();
+      });
+
+      document.getElementById('obCommitGrid').addEventListener('click', e => {
+        const btn = e.target.closest('[data-toggle-core]');
+        if (!btn) return;
+        const id = btn.dataset.toggleCore;
+        if (state.coreActionIds.includes(id)) {
+          if (state.coreActionIds.length === 1) {
+            showToast('حداقل یک عمل اصلی برای برنامه روزانه انتخاب کنید');
+            return;
+          }
+          state.coreActionIds = state.coreActionIds.filter(x => x !== id);
+        } else {
+          state.coreActionIds.push(id);
+        }
+        saveState();
+        renderOnboarding();
+      });
+
+      document.getElementById('btnFastModeSelect').addEventListener('click', () => {
+        state.fastingMode = 'select';
+        saveState();
+        renderOnboarding();
+      });
+      document.getElementById('btnFastModeLater').addEventListener('click', () => {
+        state.fastingMode = 'later';
+        saveState();
+        renderOnboarding();
+      });
+      document.getElementById('btnFastAyyam').addEventListener('click', () => {
+        state.fastingMode = 'select';
+        [13, 14, 15].forEach(d => { if (!state.plannedFastDays.includes(d)) state.plannedFastDays.push(d); });
+        saveState();
+        renderOnboarding();
+      });
+      document.getElementById('btnFastTriplet1').addEventListener('click', () => {
+        state.fastingMode = 'select';
+        [7, 8, 9].forEach(d => { if (!state.plannedFastDays.includes(d)) state.plannedFastDays.push(d); });
+        saveState();
+        renderOnboarding();
+      });
+      document.getElementById('btnFastClear').addEventListener('click', () => {
+        state.plannedFastDays = [];
+        saveState();
+        renderOnboarding();
+      });
+
+      document.getElementById('obFastingCalGrid').addEventListener('click', e => {
+        const btn = e.target.closest('[data-pick-fast-day]');
+        if (!btn) return;
+        const d = Number(btn.dataset.pickFastDay);
+        if (state.plannedFastDays.includes(d)) {
+          state.plannedFastDays = state.plannedFastDays.filter(x => x !== d);
+        } else {
+          state.plannedFastDays.push(d);
+        }
+        saveState();
+        renderOnboarding();
+      });
+
+      document.getElementById('btnObPrev').addEventListener('click', () => {
+        if (obStep > 1) { obStep--; renderOnboarding(); }
+      });
+      document.getElementById('btnObNext').addEventListener('click', () => {
+        if (obStep < 4) { obStep++; renderOnboarding(); }
+      });
+      function finishOnboarding() {
+        state.onboardingCompleted = true;
+        saveState();
+        closeModal('onboardingModal');
+        renderAll();
+        showToast('برنامه شخصی مراقبه‌ی رجب شما ذخیره شد ✨');
+      }
+      document.getElementById('btnObFinish').addEventListener('click', finishOnboarding);
+      document.getElementById('btnCloseObTop').addEventListener('click', () => {
+        state.onboardingCompleted = true;
+        saveState();
+        closeModal('onboardingModal');
+        renderAll();
+      });
+
+      // Dua & Tasbih Modal Events
+      document.getElementById('btnCopyDua').addEventListener('click', () => {
+        if (currentModalCopyText) copyText(currentModalCopyText);
+      });
+      document.getElementById('btnMarkDoneFromModal').addEventListener('click', () => {
+        if (!currentModalActionId) return;
+        const action = ACTIONS.find(a => a.id === currentModalActionId);
+        const day = state.selectedDay;
+        const dayObj = DAYS[day - 1];
+        const c = getDayChecks(day);
+        const isDone = getActionStatus(day, action) === 'done';
+
+        if (action.type === 'dual_morning_evening') {
+          c.a3_am = !isDone; c.a3_pm = !isDone;
+        } else if (action.type === 'fasting') {
+          c.a13_fast = !isDone; if (isDone) c.a13_alt = false;
+        } else if (action.type === 'sadaqah_friday' && dayObj.isFriday) {
+          c.a14 = !isDone; c.a15_fri = !isDone;
+        } else {
+          c[action.id] = !isDone;
+        }
+        saveState();
+        renderAll();
+        closeModal('duaModal');
+        showToast(isDone ? 'تیک این عمل برداشته شد' : 'به عنوان انجام‌شده ثبت شد ✓');
+      });
+
+      document.getElementById('tasbihTapBtn').addEventListener('click', () => updateTasbih(1));
+      document.getElementById('tasbihMinusBtn').addEventListener('click', () => updateTasbih(-1));
+      document.getElementById('tasbihPlus10Btn').addEventListener('click', () => updateTasbih(10));
+      document.getElementById('tasbihFillBtn').addEventListener('click', () => { if (tasbihCtx) updateTasbih(0, tasbihCtx.target); });
+      document.getElementById('tasbihResetBtn').addEventListener('click', () => updateTasbih(0, 0));
+
+      // Backup Modal Events
+      document.getElementById('btnExportJson').addEventListener('click', exportBackup);
+      document.getElementById('importJsonInput').addEventListener('change', e => {
+        const file = e.target.files && e.target.files[0];
+        if (!file) return;
+        const reader = new FileReader();
+        reader.onload = () => {
+          try {
+            const parsed = JSON.parse(String(reader.result));
+            if (typeof parsed !== 'object' || !parsed) throw new Error('invalid');
+            state = Object.assign(defaultState(), parsed);
+            saveState();
+            renderAll();
+            closeModal('backupModal');
+            showToast('نسخه پشتیبان با موفقیت بازیابی شد ✨');
+          } catch (err) {
+            showToast('فایل پشتیبان معتبر نیست');
+          }
+          e.target.value = '';
+        };
+        reader.readAsText(file);
+      });
+
+      document.getElementById('btnAskReset').addEventListener('click', () => {
+        document.getElementById('resetConfirmBox').style.display = 'block';
+      });
+      document.getElementById('btnCancelReset').addEventListener('click', () => {
+        document.getElementById('resetConfirmBox').style.display = 'none';
+      });
+      document.getElementById('btnConfirmReset').addEventListener('click', () => {
+        const keepTheme = state.theme;
+        const keepFont = state.uiFont;
+        state = defaultState();
+        state.theme = keepTheme;
+        state.uiFont = keepFont;
+        saveState();
+        renderAll();
+        closeModal('backupModal');
+        openOnboarding(1);
+        showToast('اطلاعات پاک شد؛ برنامه جدید را تنظیم کنید');
+      });
+
+      // Modal Closers
+      document.querySelectorAll('[data-close-modal]').forEach(btn => {
+        btn.addEventListener('click', () => closeModal(btn.dataset.closeModal));
+      });
+      document.querySelectorAll('.modal-backdrop').forEach(bd => {
+        bd.addEventListener('click', e => {
+          if (e.target === bd) {
+            if (bd.id === 'onboardingModal') {
+              state.onboardingCompleted = true;
+              saveState();
+            }
+            closeModal(bd.id);
+          }
+        });
+      });
+      document.addEventListener('keydown', e => {
+        if (e.key === 'Escape') {
+          document.querySelectorAll('.modal-backdrop.open').forEach(bd => {
+            if (bd.id === 'onboardingModal') {
+              state.onboardingCompleted = true;
+              saveState();
+            }
+            bd.classList.remove('open');
+          });
+        }
+      });
+
+      // Initial Render + Auto-open Onboarding on First Visit
+      renderAll();
+      if (!state.onboardingCompleted) {
+        openOnboarding(1);
+      }
+      if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost')) {
+        window.addEventListener('load', () => {
+          navigator.serviceWorker.register('./sw.js').catch(() => {});
+        });
+      }
+    })();
+  </script>
+</body>
+</html>
